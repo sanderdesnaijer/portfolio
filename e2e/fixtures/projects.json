@@ -2,7 +2,7 @@
   {
     "_createdAt": "2026-11-28T12:10:20Z",
     "_id": "project-cubetorial",
-    "_updatedAt": "2026-11-28T12:10:20Z",
+    "_updatedAt": "2026-11-28T13:40:11Z",
     "body": [
       {
         "_key": "fc6ebb12-186",
@@ -906,8 +906,8 @@
     "description": null,
     "excerpt": "How learning the Rubik's Cube led me to build Cubetorial, a free interactive course and webcam solver, and the unexpected technical challenges along the way.",
     "faq": null,
-    "imageAlt": "Cubetorial's home page, with a 3D Rubik's Cube showing how to insert a white corner",
-    "imageURL": "https://cdn.sanity.io/images/c6ybobx3/production/f2ff60ff56819bd9bcbe93209e478750c89ba098-1720x880.png",
+    "imageAlt": "Illustration of a scrambled Rubik's Cube next to the same cube solved, with the Cubetorial logo",
+    "imageURL": "https://cdn.sanity.io/images/c6ybobx3/production/fe3e1940815beb7324a38ee7f8b1ced17603aed0-1720x880.png",
     "jsonLdApplicationCategory": null,
     "jsonLdCodeRepository": null,
     "jsonLdDownloadUrl": null,
@@ -937,9 +937,9 @@
     ],
     "mainImage": {
       "_type": "image",
-      "alt": "Cubetorial's home page, with a 3D Rubik's Cube showing how to insert a white corner",
+      "alt": "Illustration of a scrambled Rubik's Cube next to the same cube solved, with the Cubetorial logo",
       "asset": {
-        "_ref": "image-f2ff60ff56819bd9bcbe93209e478750c89ba098-1720x880-png",
+        "_ref": "image-fe3e1940815beb7324a38ee7f8b1ced17603aed0-1720x880-png",
         "_type": "reference"
       }
     },
