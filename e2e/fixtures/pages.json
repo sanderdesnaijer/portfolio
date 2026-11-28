@@ -39,7 +39,7 @@
   {
     "_createdAt": "2025-01-25T08:31:11Z",
     "_id": "f03086af-d6e3-47a5-a612-2a5f03b4cf76",
-    "_updatedAt": "2026-11-20T09:05:56Z",
+    "_updatedAt": "2026-11-28T12:36:43Z",
     "body": [
       {
         "_key": "937ae82b-1ac",
@@ -378,7 +378,7 @@
       }
     ],
     "content": null,
-    "description": "Sander de Snaijer is a frontend developer with 15+ years of experience at companies like KNMI, Bynder and Dutch government. Based in the Netherlands.",
+    "description": "Sander de Snaijer is a frontend developer with 15+ years of experience at MET Norway, KNMI, Bynder and Dutch government. Based in the Netherlands.",
     "disableBrandTitleSuffix": true,
     "imageAlt": "3D face mesh wireframe portrait of Sander de Snaijer using MediaPipe face tracking technology",
     "imageURL": "https://cdn.sanity.io/images/c6ybobx3/production/bb91b982d1da045d59845e99cc0f19af92857301-1280x720.webp",
