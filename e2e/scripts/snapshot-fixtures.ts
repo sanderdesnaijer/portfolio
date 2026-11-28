@@ -13,6 +13,7 @@ import { createClient } from "@sanity/client";
 import { writeFileSync, mkdirSync } from "fs";
 import { resolve } from "path";
 import dotenv from "dotenv";
+import { format, resolveConfig } from "prettier";
 
 dotenv.config({ path: resolve(__dirname, "../../.env.local") });
 
@@ -35,6 +36,15 @@ const client = createClient({
 
 const isDryRun = process.argv.includes("--dry-run");
 const fixturesDir = resolve(__dirname, "../fixtures");
+
+/** Write a file formatted with the project's Prettier config, so fixture diffs only show content changes. */
+async function writeFormatted(filePath: string, content: string) {
+  const options = await resolveConfig(filePath);
+  writeFileSync(
+    filePath,
+    await format(content, { ...options, filepath: filePath })
+  );
+}
 
 /** Queries are supersets of those in sanity/lib/queries.ts (extra fields are harmless) */
 const queries: Record<
@@ -115,7 +125,7 @@ async function snapshot() {
         const count = Array.isArray(data) ? data.length : data ? 1 : 0;
         console.log(`  ${name}.json: ${count} item(s)`);
       } else {
-        writeFileSync(filePath, JSON.stringify(data, null, 2) + "\n");
+        await writeFormatted(filePath, JSON.stringify(data, null, 2));
         const count = Array.isArray(data) ? data.length : data ? 1 : 0;
         console.log(`  wrote ${name}.json (${count} item(s))`);
       }
@@ -131,7 +141,7 @@ async function snapshot() {
       Object.keys(queries)
         .map((name) => `export { default as ${name} } from "./${name}.json";`)
         .join("\n") + "\n";
-    writeFileSync(resolve(fixturesDir, "index.ts"), indexContent);
+    await writeFormatted(resolve(fixturesDir, "index.ts"), indexContent);
     console.log("  wrote index.ts");
   }
 
