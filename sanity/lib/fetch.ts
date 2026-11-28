@@ -29,15 +29,19 @@ export async function sanityFetch<QueryResponse>({
     );
   }
   const isDevelopment = process.env.NODE_ENV === "development";
+  // Local review of unpublished drafts: `next dev` only, never in a build.
+  const isLocalDraftPreview =
+    isDevelopment && process.env.SANITY_PREVIEW_DRAFTS === "true";
+  const showDrafts = isDraftMode || isLocalDraftPreview;
 
   return client
     .withConfig({
-      useCdn: isDevelopment,
+      useCdn: isDevelopment && !isLocalDraftPreview,
     })
     .fetch<QueryResponse>(query, queryParams, {
       cache: isDevelopment || isDraftMode ? undefined : "force-cache",
       // cache: isDevelopment || isDraftMode ? undefined : "no-store",
-      perspective: isDraftMode ? "previewDrafts" : "published",
+      perspective: showDrafts ? "previewDrafts" : "published",
       ...(isDraftMode && {
         token,
       }),
