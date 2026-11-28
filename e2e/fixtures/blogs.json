@@ -2,7 +2,7 @@
   {
     "_createdAt": "2026-11-15T11:36:31Z",
     "_id": "z2VyvXd5YFZ9gwC9IzxFF3",
-    "_updatedAt": "2026-11-15T12:03:04Z",
+    "_updatedAt": "2026-11-15T12:39:33Z",
     "author": "Sander de Snaijer",
     "body": [
       {
@@ -828,7 +828,7 @@
         "question": "Do I need to download the .task file to use MediaPipe?"
       }
     ],
-    "imageURL": "https://cdn.sanity.io/images/c6ybobx3/production/4523fd97d7b317a2a8aefab617debe6e6b77d513-1200x630.webp?w=1200&h=630&fit=crop&auto=format",
+    "imageURL": "https://cdn.sanity.io/images/c6ybobx3/production/cad842b8a45a07e7c6697e34871356ee22e12605-1200x630.png?w=1200&h=630&fit=crop&auto=format",
     "links": [
       {
         "_key": "b6375464-691",
@@ -853,7 +853,7 @@
       "_type": "image",
       "alt": "The MediaPipe face and hand landmarker model files, face_landmarker.task and hand_landmarker.task",
       "asset": {
-        "_ref": "image-4523fd97d7b317a2a8aefab617debe6e6b77d513-1200x630-webp",
+        "_ref": "image-cad842b8a45a07e7c6697e34871356ee22e12605-1200x630-png",
         "_type": "reference"
       }
     },
