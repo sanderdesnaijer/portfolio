@@ -1,5 +1,990 @@
 [
   {
+    "_createdAt": "2026-11-28T12:10:20Z",
+    "_id": "project-cubetorial",
+    "_updatedAt": "2026-11-28T12:10:20Z",
+    "body": [
+      {
+        "_key": "fc6ebb12-186",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "fcd153c7-b38",
+            "_type": "span",
+            "marks": [],
+            "text": "I've always found the Rubik's Cube fascinating. Watching someone solve one in a few seconds looks a lot like a magic trick, and I never understood how people remembered all those moves."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "c0862887-da7",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "0ec055a9-3f8",
+            "_type": "span",
+            "marks": [],
+            "text": "There's a bar I visit regularly that has a Rubik's Cube lying around. Seeing it there over and over, and picking it up now and then, made me curious whether I could learn to solve it. Around the same time, I was spending quite a few minutes a day waiting for AI tools to finish coding tasks. I started using those breaks to practise. With some YouTube tutorials and the beginner's method, which solves the cube layer by layer, I managed my first solve after about three evenings. Doing it again without help was a different story."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "76248af6-9c4",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "79de2b00-8b7",
+            "_type": "span",
+            "marks": [],
+            "text": "Learning was only the beginning"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "dd6dfaea-24c",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "b0fe4945-ba3",
+            "_type": "span",
+            "marks": [],
+            "text": "Some of the videos were really good at explaining the different situations you can run into. But I didn't want a video playing next to me every time, so I looked for something printable. The cheat sheets I found usually listed the main steps and algorithms, the fixed sequences of moves you memorise, but left out the exceptions that explained when to use which. I ended up switching between videos, websites and PDFs, some of which assumed things I'd never heard of."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "b0149426-6f6",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "abca9011-405",
+            "_type": "span",
+            "marks": [],
+            "text": "Mistakes were the worst part. You can rewind a video, but not the cube in your hands. One wrong turn halfway through an algorithm and I often had no idea where it went wrong, so I'd scramble the whole thing and begin again. Following a video also meant a lot of pausing just to work out which side I was supposed to turn."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "62bc0923-e11",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "9b110e6b-858",
+            "_type": "span",
+            "marks": [],
+            "text": "I also tried a few apps that scan a scrambled cube and give you a solution. The technology interested me, although some only let me scan a few times before asking me to pay. That made me wonder whether I could build something similar myself, free in a browser, and combine it with a better way of learning: every move playing forwards and backwards on a 3D cube, with the explanations and the awkward cases in one place. That became "
+          },
+          {
+            "_key": "4ffd7c34-59a",
+            "_type": "span",
+            "marks": ["c7e139f6-994"],
+            "text": "Cubetorial"
+          },
+          {
+            "_key": "8e2dd967-936",
+            "_type": "span",
+            "marks": [],
+            "text": "."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "c7e139f6-994",
+            "_type": "link",
+            "href": "https://cubetorial.com"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "b0a508d9-0d0",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "c01963c8-d1f",
+            "_type": "span",
+            "marks": [],
+            "text": "What Cubetorial does today"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "2648623b-e0f",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "5c82aa21-5f4",
+            "_type": "span",
+            "marks": [],
+            "text": "The core is a "
+          },
+          {
+            "_key": "ce5ac5f1-aa5",
+            "_type": "span",
+            "marks": ["4c458bab-8e6"],
+            "text": "beginner's course in seven steps"
+          },
+          {
+            "_key": "08f6dd38-e74",
+            "_type": "span",
+            "marks": [],
+            "text": ", from the white cross to twisting the last yellow corners. Each lesson covers the situations you can actually run into, including the exceptions I kept missing. Moves are explained in plain words next to the standard notation, the letters like R and U' that cubers use, and a 3D cube starts from the position in the picture and plays the case. You can step through an algorithm one move at a time, forwards and backwards, and every lesson has a printable cheat sheet that matches what it teaches."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "4c458bab-8e6",
+            "_type": "link",
+            "href": "https://cubetorial.com/learn/beginners"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "97c2ebac-b46",
+        "_type": "image",
+        "alt": "A Cubetorial lesson page for step 2, White Corners, with the goal shown on a cube diagram",
+        "asset": {
+          "_ref": "image-899640dcc48fba7df67c5de5e9b76309a67ac90f-1920x753-png",
+          "_type": "reference"
+        }
+      },
+      {
+        "_key": "fc987934-640",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "537a7a3f-511",
+            "_type": "span",
+            "marks": [],
+            "text": "Then there's the "
+          },
+          {
+            "_key": "2bd4c19b-e06",
+            "_type": "span",
+            "marks": ["8731b62a-821"],
+            "text": "cube solver"
+          },
+          {
+            "_key": "6e4f4a5b-926",
+            "_type": "span",
+            "marks": [],
+            "text": ". You show it the six sides of your cube through your camera, it shows the colours it reads so you can fix any, and it plays a short solution move by move on a 3D copy of your cube. It's free, it needs no account, and the camera picture is processed in your browser and never uploaded."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "8731b62a-821",
+            "_type": "link",
+            "href": "https://cubetorial.com/solver"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "ccf4ac21-351",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "a4078c85-74b",
+            "_type": "span",
+            "marks": [],
+            "text": "Left and right"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "2d61f1a8-a3f",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "f5028540-aeb",
+            "_type": "span",
+            "marks": [],
+            "text": "The scanner needs to see all six sides, so between captures it has to tell you which way to rotate the whole cube. On a laptop, Cubetorial mirrors the webcam preview the way video-call apps do, so your right hand shows up on the right. But the camera sees the side of the cube facing "
+          },
+          {
+            "_key": "1088211e-3c0",
+            "_type": "span",
+            "marks": ["em"],
+            "text": "it"
+          },
+          {
+            "_key": "4513d006-f98",
+            "_type": "span",
+            "marks": [],
+            "text": ", not the side facing you. Rotate the cube to the right and the side facing the camera moves right, while the side facing you moves left. Both are true at the same moment, and an instruction can only describe one of them."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "341ac0d4-dbb",
+        "_type": "image",
+        "alt": "Diagram from above: as the cube rotates, the side facing the webcam moves right and the side facing you moves left",
+        "asset": {
+          "_ref": "image-0177c09104d28746daaf4465b4813d10fe811b10-2000x1600-png",
+          "_type": "reference"
+        }
+      },
+      {
+        "_key": "8b6674e8-a55",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "20f754d6-c97",
+            "_type": "span",
+            "marks": [],
+            "text": "My first guide showed the rotation from the camera's side, and in one of my own webcam tests I rotated the cube the wrong way: my hands were moving the side facing me. So I rewrote the instructions from the holder's point of view: \"Turn the whole cube to your left… the side facing you moves to your left.\" That made it worse. The video was still a mirror of the camera's side, and now the words described mine. I was looking at the preview, not at my hands."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "ac094c4e-04f",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "a4a8586a-968",
+            "_type": "span",
+            "marks": [],
+            "text": "Less than two hours later the same rotation read \"Turn it to the right: the side you just scanned moves to the right.\" Opposite words for the same movement, and both of them correct. To stop going round in circles, I built three versions to compare:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "092b5057-896",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "bad6ded1-7c0",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "A"
+          },
+          {
+            "_key": "4fcfc9f3-e49",
+            "_type": "span",
+            "marks": [],
+            "text": " follows the side you just scanned, the way it moves on screen."
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "8fafc00a-c1f",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "6a6a011f-7b3",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "B"
+          },
+          {
+            "_key": "7a34c5a6-c12",
+            "_type": "span",
+            "marks": [],
+            "text": " reverses the arrow, the words and the animation."
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "aa0949f5-691",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "8f4ea1ee-8e6",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "C"
+          },
+          {
+            "_key": "24b2017a-083",
+            "_type": "span",
+            "marks": [],
+            "text": " adds a second arrow, and words, for the side in your hands."
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "91fc721b-c83",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "7dcc3b22-a7e",
+            "_type": "span",
+            "marks": [],
+            "text": "I tried all three with a real cube, and A was the one I could follow without thinking, so A became the default. It's a deliberate trade-off: with a laptop webcam the side facing you still moves the other way, and it needs testing with other webcams and other people."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "bbaa7f5e-55b",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "05d51c15-388",
+            "_type": "span",
+            "marks": [],
+            "text": "In my own tests this kept happening: the guide was correct and still confusing. One version used a see-through cube, and in one session it looked as if the animation or the arrow was reversed. Neither was. A transparent cube can be read two ways, the same kind of ambiguity as the "
+          },
+          {
+            "_key": "485706f7-aa2",
+            "_type": "span",
+            "marks": ["64fc968d-bae"],
+            "text": "Necker cube"
+          },
+          {
+            "_key": "663f7c4e-e6c",
+            "_type": "span",
+            "marks": [],
+            "text": " illusion. A solid cube removed that ambiguity."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "64fc968d-bae",
+            "_type": "link",
+            "href": "https://en.wikipedia.org/wiki/Necker_cube"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "615f5d24-921",
+        "_type": "image",
+        "alt": "The scanner's turn guide over the camera picture: a solid cube with a purple arrow on the side just scanned",
+        "asset": {
+          "_ref": "image-fd0a198b53ffbe747fa2a1211a44584d714a3336-1920x1020-png",
+          "_type": "reference"
+        }
+      },
+      {
+        "_key": "6ad2169c-bdb",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "35de8045-a5a",
+            "_type": "span",
+            "marks": [],
+            "text": "Another problem appeared on launch day, the first time I scanned on an iPhone. The scan gave no solution and red and orange looked swapped, but colour recognition wasn't to blame: I'd held three sides upside down, and the scanner put two of them in each other's places. Now, when the captured sides can't form a real cube, the scanner rebuilds it from the colours alone, trying every way each side could have been held. If exactly one real cube fits, it shows that result on the check screen with a note and lets you check the colours before solving. If none or more than one fits, it doesn't guess."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "e6ab9324-e0c",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "597074b1-8ca",
+            "_type": "span",
+            "marks": [],
+            "text": "Six colours shouldn't be this hard"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "7bcdfcca-7d7",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "ef36986d-ca6",
+            "_type": "span",
+            "marks": [],
+            "text": "I'd used webcams before, tracking "
+          },
+          {
+            "_key": "94a7446d-34e",
+            "_type": "span",
+            "marks": ["b648090b-01c"],
+            "text": "faces in Eyebrow Tetris"
+          },
+          {
+            "_key": "ac74430b-066",
+            "_type": "span",
+            "marks": [],
+            "text": " and "
+          },
+          {
+            "_key": "c62be9ae-cc9",
+            "_type": "span",
+            "marks": ["ed2858a1-16c"],
+            "text": "hands for map controls"
+          },
+          {
+            "_key": "c20ea655-3b8",
+            "_type": "span",
+            "marks": [],
+            "text": " with MediaPipe, so six colours sounded easy. But webcams adjust their colours all the time, a desk lamp is yellow and daylight is blue, stickers reflect, and red and orange are close neighbours to begin with. In the very first test with a real cube, blue squares were read as green, green as yellow and orange as red. Part of that was a bug: the scanner compared stickers with whatever centre the camera was looking at, even when it was a different side from the one it expected."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "b648090b-01c",
+            "_type": "link",
+            "href": "/projects/eyebrow-tetris"
+          },
+          {
+            "_key": "ed2858a1-16c",
+            "_type": "link",
+            "href": "/projects/map-gesture-controls"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "4cd38472-360",
+        "_type": "image",
+        "alt": "The first scan of a real cube: the coloured rings show blue squares read as green, green as yellow and orange as red",
+        "asset": {
+          "_ref": "image-da36a8ae3fe73181ff28e66aa880245aff7e871a-2000x1104-png",
+          "_type": "reference"
+        }
+      },
+      {
+        "_key": "eec7a353-88e",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "929eeb42-244",
+            "_type": "span",
+            "marks": [],
+            "text": "The idea behind the fix was to let the cube calibrate itself, properly this time. The centre pieces are fixed to the cube's core, so each side always has the same colour in its middle. That makes every cube its own colour chart, seen by your camera in your light. Cubetorial now compares each sticker only with the centres you've actually captured, instead of with a textbook red. In a simulation with four kinds of sticker plastic under five lights, matching against typical colours in RGB got 71% of the stickers right, HSV thresholds 89%, and the cube's own centres, once all six were captured, all of them. That's a simulation, not a measured accuracy. I don't have a real-world figure yet."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "bdefc1a4-d6e",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "5a42625b-90b",
+            "_type": "span",
+            "marks": [],
+            "text": "Red and orange needed extra care. In one webcam test a bright red sticker measured as close to the cube's orange as to a typical red. Switching to "
+          },
+          {
+            "_key": "46c58f28-6b7",
+            "_type": "span",
+            "marks": ["e1a0051b-c98"],
+            "text": "CIE94"
+          },
+          {
+            "_key": "2e4d4f8b-a0f",
+            "_type": "span",
+            "marks": [],
+            "text": ", a colour difference formula that counts a difference in saturation less than a difference in hue, made it clearly red. Brightness already counted for less than colour, so shadows matter less too."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "e1a0051b-c98",
+            "_type": "link",
+            "href": "https://en.wikipedia.org/wiki/Color_difference#CIE94"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "79737c85-c2c",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "213f383b-d45",
+            "_type": "span",
+            "marks": [],
+            "text": "A few smaller things help. After the first capture the scanner locks the camera's white balance and exposure where the browser and camera allow it. Otherwise a mostly red side can make the camera \"correct\" the picture towards blue-green. When the scanner isn't sure, it shows a question mark instead of guessing, and you can tap any square to fix it. Your correction then becomes an extra reference for that colour."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "5fa4ce85-605",
+        "_type": "image",
+        "alt": "The scanner before the first capture: every square shows a question mark, and the colour picker is open",
+        "asset": {
+          "_ref": "image-240c89f242a193671c5057ce8c0a9d2ea50d0382-1920x1020-png",
+          "_type": "reference"
+        }
+      },
+      {
+        "_key": "d9b4faeb-eb9",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "3f2eac98-562",
+            "_type": "span",
+            "marks": [],
+            "text": "The logo on the white sticker"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "a940b7ef-9e2",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "9a9a3381-21f",
+            "_type": "span",
+            "marks": [],
+            "text": "Plenty of cubes have the manufacturer's logo printed on the white centre sticker. The scanner used to read only the middle half of each square, which keeps the black gaps and neighbouring stickers out. But a logo sits exactly in the middle of the centre sticker, and a blue logo half the sticker's width covered most of that area, so the scanner read white as blue. The white centre is also the reference for every other white sticker, so one logo didn't break one square, it broke the meaning of \"white\" for the whole cube. In a simulated test of twelve complete scans with that logo, not one cube was read correctly."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "de1baef9-da3",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "8b9e425b-d23",
+            "_type": "span",
+            "marks": [],
+            "text": "I didn't want brand-specific rules or a machine learning model for something this small. The scanner now samples a grid of points across almost the whole sticker, groups them by colour and lets the biggest group win. A logo is a smaller group, so it's outvoted instead of blended in."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "4c1678c5-ce3",
+        "_type": "image",
+        "alt": "Diagram: sampling only the middle of a white sticker with a blue logo gives blue, while grouping points across the whole sticker gives white",
+        "asset": {
+          "_ref": "image-258dfc9146d028ae46e1f38e42114a7855163ddb-2000x1080-png",
+          "_type": "reference"
+        }
+      },
+      {
+        "_key": "23bde574-bb8",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "779435d4-1f8",
+            "_type": "span",
+            "marks": [],
+            "text": "In the same simulation all twelve scans came out right, and centred logos up to 60% of the sticker's width were read correctly. Bigger than that, the scanner starts asking, and once a print covers about half the sticker's area it simply is the biggest colour. I also scanned a real cube with a logo through my laptop webcam and kept its colour readings as a test case: all 54 stickers were named correctly. That's one solved cube in one light, so glossy and embossed logos and other lighting still need testing."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "3e816dbb-c4b",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "a8770447-3c1",
+            "_type": "span",
+            "marks": [],
+            "text": "Teaching a cube versus solving one"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "5bfc67d8-555",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "8812a96d-20e",
+            "_type": "span",
+            "marks": [],
+            "text": "My original plan was to connect the scanner to the lessons: scan your cube, and Cubetorial takes you through the beginner's method from wherever you are. I built that, and it works. Then I compared the two on one scanned cube: the lesson route took 166 moves, counting every whole-cube rotation, and the computer solver needed 18. One cube isn't a fair benchmark, so I later counted both the same way on 300 random cubes, leaving out rotations and counting a half turn as one move. The lesson route needed a median of 145 turns. Across those 300 cubes, the solver never needed more than 20 turns, and most of its solutions were exactly 20."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "1a8481f8-43b",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "faedae87-11e",
+            "_type": "span",
+            "marks": [],
+            "text": "Neither number is wrong. The beginner's method repeats a handful of memorable algorithms until each piece lands, which is what makes it learnable. A computer solver looks for a short solution to this one cube, not a sequence that's easy to learn and remember. I'd been mixing two goals, teaching someone to solve a cube and getting the cube in their hands solved, so I separated them. The public solver gives the short solution, and the lessons are where you learn to do it yourself. The lesson route didn't disappear, though. On lessons 2 to 7, if your cube isn't at that step yet, you can scan it and the lesson shows the earlier steps' moves to get you there."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "fa7edbb7-eb9",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "60d230e6-07b",
+            "_type": "span",
+            "marks": [],
+            "text": "I didn't invent a new way for computers to solve a cube. The solver is "
+          },
+          {
+            "_key": "78c4a2bf-fee",
+            "_type": "span",
+            "marks": ["4eac425d-956"],
+            "text": "min2phase"
+          },
+          {
+            "_key": "c482e690-656",
+            "_type": "span",
+            "marks": [],
+            "text": ", Chen Shuang's implementation of Herbert Kociemba's "
+          },
+          {
+            "_key": "15efbb36-7ef",
+            "_type": "span",
+            "marks": ["6a5562b6-101"],
+            "text": "two-phase algorithm"
+          },
+          {
+            "_key": "1eec1944-cfb",
+            "_type": "span",
+            "marks": [],
+            "text": ", in the copy that ships with "
+          },
+          {
+            "_key": "79a5e62c-a42",
+            "_type": "span",
+            "marks": ["83f6f714-39d"],
+            "text": "cubing.js"
+          },
+          {
+            "_key": "1eb54b26-27e",
+            "_type": "span",
+            "marks": [],
+            "text": ", the open-source library I already used for the 3D cube, with a small patch so it can be asked for a maximum length. Roughly, it first works the cube into a position that can be finished with a restricted set of moves, then finishes it. Cubetorial asks for the first solution of 20 moves or fewer, which every cube has. If the search takes more than four seconds, Cubetorial falls back to a faster solution of up to 21 moves. Either way it's short, but not guaranteed to be the shortest for your cube."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "4eac425d-956",
+            "_type": "link",
+            "href": "https://github.com/cs0x7f/min2phase"
+          },
+          {
+            "_key": "6a5562b6-101",
+            "_type": "link",
+            "href": "https://kociemba.org/cube.htm"
+          },
+          {
+            "_key": "83f6f714-39d",
+            "_type": "link",
+            "href": "https://js.cubing.net/cubing/"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "cd6f5f35-95f",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "6875a968-bd4",
+            "_type": "span",
+            "marks": [],
+            "text": "The maths behind that search is a different subject from the beginner's method I practise, and not one I'd claim to understand in depth. My part was everything around it: turning six camera pictures into a cube, rotating it to the orientation the solver expects, translating the moves back to the way you're holding your cube, and replaying them to check they really solve it before showing the result."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "8d9d6897-d67",
+        "_type": "image",
+        "alt": "The solution player at move 3 of 18, with the current move in a purple box and buttons to step back and forth",
+        "asset": {
+          "_ref": "image-81af235eca1f3f275926c886cc18d08ac74415c1-1268x1577-png",
+          "_type": "reference"
+        }
+      },
+      {
+        "_key": "97465b07-9db",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "90d7bdaf-d1e",
+            "_type": "span",
+            "marks": [],
+            "text": "Building it with AI, and checking the results"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "69a314b0-a95",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "559516a0-945",
+            "_type": "span",
+            "marks": [],
+            "text": "AI tools were part of the reason I started learning the cube, and they ended up playing a large part in building Cubetorial too. I used Claude for most of the implementation, and the first public version took about a week of trying things on a real cube and throwing them away. Knowing whether the result was right took more effort than writing it, especially because I'm still learning and can't always tell a wrong lesson from my own mistake."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "42eb7143-909",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "26271db1-6ee",
+            "_type": "span",
+            "marks": [],
+            "text": "So I set up a \"learner\": code that follows only the lessons' stated rules and printed moves, the way a beginner following them literally would. It ran through 2,000 random scrambles. Every one had to end solved, after every step everything solved earlier had to still be in place, and every case the lessons teach had to come up at least once."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "4343683e-632",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "67c609fe-148",
+            "_type": "span",
+            "marks": [],
+            "text": "Building it turned up gaps. Given a cube with the cross already done, the White Cross lesson had no \"you're already done\" rule, so someone following it literally would take the cross apart again. Later, a fix of my own gave the final step two counting rules that didn't agree, and a check caught it within minutes. Earlier checks had already found that the cheat sheet I'd used as a source showed a colour scheme no real cube can have."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "7e7d8da5-9fe",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "54a1356e-4bd",
+            "_type": "span",
+            "marks": [],
+            "text": "Tests can't tell you whether a lesson is easy to understand. They're very good at telling you when it's wrong. For clarity, I set up AI reviewers with different roles, including a UX designer, an accessibility reviewer and a simulated first-time solver who only got screenshots and page text. Over three rounds they caught unclear wording, small tap targets and missing steps. Simulated personas aren't people, though, and they tend to agree with each other more than real people would."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "d7b82432-44b",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "6a6fff1b-c12",
+            "_type": "span",
+            "marks": [],
+            "text": "Before launch, an AI audit covering SEO, content, accessibility, privacy and cube correctness came back with \"NO-GO today\". Among other things, the solver had never run on a real phone. Four of its reviewers separately caught the same false line in the solver: a closing message that wrongly said your cube would end up held a different way. The cube review also wrote its own sticker model, separate from the app's code, and ran its own 2,000 scrambles. That's a useful cross-check, but it was written with AI too. The human testing so far is mine, with real cubes on a laptop and an iPhone."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "952ded0f-779",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "bdf32843-1ed",
+            "_type": "span",
+            "marks": [],
+            "text": "What I learned, and what's next"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "f1532343-d2f",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "e1f60bca-37e",
+            "_type": "span",
+            "marks": [],
+            "text": "I started with a puzzle and ended up dealing with cameras, colour and perspective. The camera, the mirror, the person and the 3D model each have their own idea of left and right, and the interface has to pick one and stick to it. Something can be correct without being clear, and I only found out which was which by picking up a real cube."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "0ab89887-833",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "92aaa054-20b",
+            "_type": "span",
+            "marks": [],
+            "text": "I'm still learning the cube myself. I've been practising for about a month now, and my personal best is one minute and 35 seconds. That's a best, not my usual time, and the last layer still makes me stop and think. Cubetorial is live and will keep changing. Next I'd like to add faster methods such as CFOP (which I'll have to learn first) and cube patterns. The scanner also needs more cubes, cameras and, most of all, people who aren't me."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "0d519879-0f2",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "9dea1f62-3e4",
+            "_type": "span",
+            "marks": [],
+            "text": "So if there's a cube in a drawer somewhere, "
+          },
+          {
+            "_key": "382f753f-dc7",
+            "_type": "span",
+            "marks": ["fc299b7f-6f0"],
+            "text": "give Cubetorial a try"
+          },
+          {
+            "_key": "14c2a82f-bee",
+            "_type": "span",
+            "marks": [],
+            "text": ". If it misreads your colours, or a lesson loses you somewhere, I'd like to hear about it."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "fc299b7f-6f0",
+            "_type": "link",
+            "href": "https://cubetorial.com"
+          }
+        ],
+        "style": "normal"
+      }
+    ],
+    "companyLogo": null,
+    "companyName": null,
+    "description": null,
+    "excerpt": "How learning the Rubik's Cube led me to build Cubetorial, a free interactive course and webcam solver, and the unexpected technical challenges along the way.",
+    "faq": null,
+    "imageAlt": "Cubetorial's home page, with a 3D Rubik's Cube showing how to insert a white corner",
+    "imageURL": "https://cdn.sanity.io/images/c6ybobx3/production/f2ff60ff56819bd9bcbe93209e478750c89ba098-1720x880.png",
+    "jsonLdApplicationCategory": null,
+    "jsonLdCodeRepository": null,
+    "jsonLdDownloadUrl": null,
+    "jsonLdIsAuthor": true,
+    "jsonLdOperatingSystem": null,
+    "jsonLdProgrammingLanguage": null,
+    "jsonLdType": ["CreativeWork"],
+    "links": [
+      {
+        "_key": "60633811-031",
+        "icon": "demo",
+        "link": "https://cubetorial.com",
+        "title": "Try Cubetorial"
+      },
+      {
+        "_key": "44c23ef6-e48",
+        "icon": "demo",
+        "link": "https://cubetorial.com/solver",
+        "title": "Scan your own cube with the solver"
+      },
+      {
+        "_key": "60343415-2d3",
+        "icon": "externalLink",
+        "link": "https://cubetorial.com/learn/beginners",
+        "title": "Learn the beginner's method"
+      }
+    ],
+    "mainImage": {
+      "_type": "image",
+      "alt": "Cubetorial's home page, with a 3D Rubik's Cube showing how to insert a white corner",
+      "asset": {
+        "_ref": "image-f2ff60ff56819bd9bcbe93209e478750c89ba098-1720x880-png",
+        "_type": "reference"
+      }
+    },
+    "publishedAt": "2026-11-28T12:10:19.391Z",
+    "slug": {
+      "_type": "slug",
+      "current": "cubetorial"
+    },
+    "tags": [
+      {
+        "_id": "d5957908-8f89-462f-a5e1-9a49c0963175",
+        "label": "NextJS"
+      },
+      {
+        "_id": "145a41ce-bbe3-4195-8011-3831affaad02",
+        "label": "React"
+      },
+      {
+        "_id": "7d6516a5-39e9-4fe1-b21d-9a01863e34ea",
+        "label": "Typescript"
+      },
+      {
+        "_id": "0d23f922-7c19-4b20-8e79-090ebc974bd8",
+        "label": "Tailwind CSS"
+      },
+      {
+        "_id": "68a3161b-e6a1-4e5c-8774-7c5d54ada0ad",
+        "label": "Webcam"
+      },
+      {
+        "_id": "02a88284-ab90-44a5-a858-abfb625f1fd5",
+        "label": "Computer vision"
+      },
+      {
+        "_id": "757d6e34-1cbf-40b1-8e9e-9e4e7aace891",
+        "label": "Playwright"
+      },
+      {
+        "_id": "aac48aa8-0748-4a1a-bdca-af51c4d3313b",
+        "label": "Vercel"
+      }
+    ],
+    "title": "From Learning the Rubik's Cube to Building My Own Solver"
+  },
+  {
     "_createdAt": "2026-09-14T18:03:58Z",
     "_id": "733a3ffc-32d3-4c5a-a3a3-1ae4f9d9a342",
     "_updatedAt": "2026-09-14T18:15:14Z",
