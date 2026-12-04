@@ -1,5 +1,2759 @@
 [
   {
+    "_createdAt": "2026-12-04T09:20:00Z",
+    "_id": "blog-laser-eyes",
+    "_updatedAt": "2026-12-04T09:20:00Z",
+    "author": "Sander de Snaijer",
+    "body": [
+      {
+        "_key": "44797c89-777",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "5b3f30d4-d9b",
+            "_type": "span",
+            "marks": [],
+            "text": "Shoot laser beams from your eyes to your fingertips using MediaPipe and Canvas 2D. No npm, no backend, one HTML file."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "2d3d8fc6-016",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "08f98228-454",
+            "_type": "span",
+            "marks": ["692054dd-766"],
+            "text": "Try the live demo"
+          },
+          {
+            "_key": "b210ce72-464",
+            "_type": "span",
+            "marks": [],
+            "text": " or "
+          },
+          {
+            "_key": "5b3d67e7-373",
+            "_type": "span",
+            "marks": ["49822030-282"],
+            "text": "play it in Pug's Hunt"
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "692054dd-766",
+            "_type": "link",
+            "href": "https://demos.sanderdesnaijer.com/demos/laser-eyes/"
+          },
+          {
+            "_key": "49822030-282",
+            "_type": "link",
+            "href": "https://pugshunt.com/play?weapon=laser"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "09b00cd8-f8a",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "cd51fbdf-394",
+            "_type": "span",
+            "marks": [],
+            "text": "What You'll Build"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "9f4b2643-d05",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "e7ab4adb-a45",
+            "_type": "span",
+            "marks": [],
+            "text": "A real-time laser eyes effect that runs entirely in the browser. Open your mouth and hold up your hand to fire red laser beams from your iris to your fingertip, complete with fire particles at the impact point. Raise your eyebrows and your pupils glow red like the Terminator. Two hands work too, with each eye targeting the nearest finger."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "6284875c-a0e",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "bbad70f5-38f",
+            "_type": "span",
+            "marks": [],
+            "text": "Features at a glance:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "d56c0e96-8da",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "1891ded2-d26",
+            "_type": "span",
+            "marks": [],
+            "text": "👄 Mouth trigger: open your mouth to fire lasers from both eyes to your fingertip"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "76065006-bcb",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "95befc3e-7d0",
+            "_type": "span",
+            "marks": [],
+            "text": "✌️ Two-hand support: each eye locks onto the nearest finger"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "9897e3ab-b33",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "4989dcc9-053",
+            "_type": "span",
+            "marks": [],
+            "text": "🔴 Eyebrow glow: raise your eyebrows for red Terminator-style pupils (independent of the lasers)"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "a201d4d0-c3c",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "d3e41b84-404",
+            "_type": "span",
+            "marks": [],
+            "text": "🔥 Fire particles: HSL-colored fire explodes at the impact point with additive blending"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "42782394-78d",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "293484af-ee6",
+            "_type": "span",
+            "marks": [],
+            "text": "We'll use Google's "
+          },
+          {
+            "_key": "d7084547-eb8",
+            "_type": "span",
+            "marks": ["2302076a-8ed"],
+            "text": "MediaPipe FaceLandmarker"
+          },
+          {
+            "_key": "4ba70266-2c8",
+            "_type": "span",
+            "marks": [],
+            "text": " to find eyes, mouth, and eyebrows, the "
+          },
+          {
+            "_key": "2a4a7549-221",
+            "_type": "span",
+            "marks": ["7a1867d5-687"],
+            "text": "HandLandmarker"
+          },
+          {
+            "_key": "4ed6048f-534",
+            "_type": "span",
+            "marks": [],
+            "text": " to track fingertips, and plain Canvas 2D for all the visual effects."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "2302076a-8ed",
+            "_type": "link",
+            "href": "https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/web_js"
+          },
+          {
+            "_key": "7a1867d5-687",
+            "_type": "link",
+            "href": "https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/web_js"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "1fbcc026-e46",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "10b8ef8b-46c",
+            "_type": "span",
+            "marks": [],
+            "text": "This builds on my earlier "
+          },
+          {
+            "_key": "06edefaa-9dc",
+            "_type": "span",
+            "marks": ["bed712a3-053"],
+            "text": "MediaPipe Hand Tracking & Face Detection in JavaScript"
+          },
+          {
+            "_key": "f5e0e649-e55",
+            "_type": "span",
+            "marks": [],
+            "text": " tutorial, where we drew rainbow trails with our fingers and used an open mouth as a trigger. If you haven't used MediaPipe before, that one is a gentler start. Here we combine the same two trackers into something a bit more dramatic."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "bed712a3-053",
+            "_type": "link",
+            "href": "/blog/mediapipe-hand-face-tracking"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "85145b82-df3",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "ed487aa8-405",
+            "_type": "span",
+            "marks": [],
+            "text": "If you want a full breakdown of all 478 face mesh landmark points, check out the "
+          },
+          {
+            "_key": "c77cd984-7c1",
+            "_type": "span",
+            "marks": ["b87c661b-abf"],
+            "text": "MediaPipe Face Mesh: All 478 Landmark Points"
+          },
+          {
+            "_key": "2fd0b78f-339",
+            "_type": "span",
+            "marks": [],
+            "text": " reference guide."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "b87c661b-abf",
+            "_type": "link",
+            "href": "/blog/mediapipe-face-mesh-landmarks"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "d4f532cc-a7b",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "d15fd264-241",
+            "_type": "span",
+            "marks": [],
+            "text": "Before You Start"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "70dba894-a11",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "190b9280-09b",
+            "_type": "span",
+            "marks": [],
+            "text": "You need to serve the file over HTTP. "
+          },
+          {
+            "_key": "7160c1b4-3ae",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "getUserMedia()"
+          },
+          {
+            "_key": "88e81076-d9f",
+            "_type": "span",
+            "marks": [],
+            "text": " (webcam access) is blocked on "
+          },
+          {
+            "_key": "fd521ec9-708",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "file://"
+          },
+          {
+            "_key": "13c7cf42-63f",
+            "_type": "span",
+            "marks": [],
+            "text": " URLs. Open a terminal in your project folder and run:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "f4124290-8c5",
+        "_type": "codeBlock",
+        "code": "python3 -m http.server 8080",
+        "language": "bash"
+      },
+      {
+        "_key": "63c70fc4-1ac",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "76d3b8df-12e",
+            "_type": "span",
+            "marks": [],
+            "text": "Then open "
+          },
+          {
+            "_key": "8432d4a9-0ef",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "http://localhost:8080"
+          },
+          {
+            "_key": "4d0ce50c-9d7",
+            "_type": "span",
+            "marks": [],
+            "text": " in Chrome or Edge."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "b1618fb2-010",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "26f1ffee-30d",
+            "_type": "span",
+            "marks": [],
+            "text": "Step 1: HTML + CSS Skeleton"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "d6df0f0f-448",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "f82f67c4-5ba",
+            "_type": "span",
+            "marks": [],
+            "text": "Create a file called "
+          },
+          {
+            "_key": "694b9117-86b",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "index.html"
+          },
+          {
+            "_key": "04a6af2a-0e4",
+            "_type": "span",
+            "marks": [],
+            "text": ". We need a "
+          },
+          {
+            "_key": "2785270d-947",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "<video>"
+          },
+          {
+            "_key": "72677ce5-c89",
+            "_type": "span",
+            "marks": [],
+            "text": " element for the webcam and a "
+          },
+          {
+            "_key": "7d645673-0d6",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "<canvas>"
+          },
+          {
+            "_key": "985e25c1-b92",
+            "_type": "span",
+            "marks": [],
+            "text": " on top for effects. The canvas sits absolutely positioned over the video so we can draw without blocking the feed."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "34dd3eb8-2ad",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "d0626c0e-a72",
+            "_type": "span",
+            "marks": [],
+            "text": "Both the video and canvas get "
+          },
+          {
+            "_key": "eaeaac57-30f",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "transform: scaleX(-1)"
+          },
+          {
+            "_key": "2a31e021-da1",
+            "_type": "span",
+            "marks": [],
+            "text": ". This mirrors the image so it feels natural, like looking in a mirror. Skip this and moving your left hand moves things on the right side of the screen."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "b215b135-3b6",
+        "_type": "codeBlock",
+        "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\" />\n  <title>Laser Eyes</title>\n  <style>\n    html, body {\n      margin: 0; padding: 0;\n      background: #000;\n      overflow: hidden; height: 100%;\n      font-family: monospace; color: #fff;\n    }\n    .stage { position: fixed; inset: 0; display: grid; place-items: center; }\n    .wrapper { position: relative; max-width: 100vw; max-height: 100vh; }\n    video, canvas {\n      display: block; max-width: 100vw; max-height: 100vh;\n      transform: scaleX(-1);\n    }\n    canvas { position: absolute; inset: 0; pointer-events: none; }\n    #status {\n      position: fixed; top: 50%; left: 50%;\n      transform: translate(-50%, -50%);\n      font-size: 14px; opacity: 0.8;\n    }\n  </style>\n</head>\n<body>\n  <div id=\"status\">Loading laser eyes...</div>\n  <div class=\"stage\">\n    <div class=\"wrapper\">\n      <video id=\"cam\" autoplay muted playsinline></video>\n      <canvas id=\"fx\"></canvas>\n    </div>\n  </div>\n  <script type=\"module\">\n    // We'll fill this in step by step\n  </script>\n</body>\n</html>",
+        "language": "html"
+      },
+      {
+        "_key": "bf4eee14-68b",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "8ee60f42-42f",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "What you should see:"
+          },
+          {
+            "_key": "177b1646-752",
+            "_type": "span",
+            "marks": [],
+            "text": " A black page with \"Loading laser eyes...\" centered on screen."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "c0a1b23c-ceb",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "5d6fbb47-1bf",
+            "_type": "span",
+            "marks": [],
+            "text": "Step 2: Start the Webcam"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "2d85e0ea-b3a",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "8d837025-1e4",
+            "_type": "span",
+            "marks": [],
+            "text": "Inside the "
+          },
+          {
+            "_key": "da9aa6c3-738",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "<script>"
+          },
+          {
+            "_key": "8d8e52f3-8d6",
+            "_type": "span",
+            "marks": [],
+            "text": " tag, grab the DOM elements and write a "
+          },
+          {
+            "_key": "aa1619a4-612",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "startCamera()"
+          },
+          {
+            "_key": "8ac79ac7-364",
+            "_type": "span",
+            "marks": [],
+            "text": " function. We request 1280x720 with "
+          },
+          {
+            "_key": "59e8ee87-631",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "facingMode: \"user\""
+          },
+          {
+            "_key": "54c532bb-705",
+            "_type": "span",
+            "marks": [],
+            "text": " for the front camera. Once the video fires "
+          },
+          {
+            "_key": "923c8325-761",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "loadeddata"
+          },
+          {
+            "_key": "5d77299d-cf1",
+            "_type": "span",
+            "marks": [],
+            "text": ", we match the canvas dimensions to the native video resolution so our drawing coordinates line up pixel for pixel."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "b01930ed-2e6",
+        "_type": "codeBlock",
+        "code": "const video  = document.getElementById(\"cam\");\nconst fx     = document.getElementById(\"fx\");\nconst ctx    = fx.getContext(\"2d\");\nconst status = document.getElementById(\"status\");\n\nasync function startCamera() {\n  const stream = await navigator.mediaDevices.getUserMedia({\n    video: { width: 1280, height: 720, facingMode: \"user\" },\n  });\n  video.srcObject = stream;\n  await new Promise((res) => {\n    video.addEventListener(\"loadeddata\", res, { once: true });\n  });\n  fx.width  = video.videoWidth;\n  fx.height = video.videoHeight;\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "0a89b00d-597",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "ee34fb94-43a",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "What you should see:"
+          },
+          {
+            "_key": "2e67739a-16e",
+            "_type": "span",
+            "marks": [],
+            "text": " Your webcam feed appears, mirrored like a selfie camera. If the browser asks for camera permission, click Allow."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "e1cad3d8-3a0",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "aae1854e-670",
+            "_type": "span",
+            "marks": [],
+            "text": "Step 3: Load the FaceLandmarker"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "05f78f2f-217",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "987c7ff2-759",
+            "_type": "span",
+            "marks": [],
+            "text": "We import directly from the MediaPipe CDN. No npm, no bundler needed. The "
+          },
+          {
+            "_key": "de3b0292-ff3",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "FilesetResolver"
+          },
+          {
+            "_key": "66b6c98c-381",
+            "_type": "span",
+            "marks": [],
+            "text": " loads the WASM runtime, then we create a "
+          },
+          {
+            "_key": "44a2a3c2-e3c",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "FaceLandmarker"
+          },
+          {
+            "_key": "6c30e85a-65b",
+            "_type": "span",
+            "marks": [],
+            "text": " configured for video mode with GPU acceleration. We only need one face and don't need blendshapes, so those stay off."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "37124a8a-34b",
+        "_type": "codeBlock",
+        "code": "import {\n  FaceLandmarker,\n  FilesetResolver,\n} from \"https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs\";\n\nlet faceLandmarker;\n\nasync function startMediaPipe() {\n  const fileset = await FilesetResolver.forVisionTasks(\n    \"https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm\"\n  );\n  faceLandmarker = await FaceLandmarker.createFromOptions(fileset, {\n    baseOptions: {\n      modelAssetPath:\n        \"https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task\",\n      delegate: \"GPU\",\n    },\n    runningMode: \"VIDEO\",\n    numFaces: 1,\n    outputFaceBlendshapes: false,\n  });\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "abc38834-ccb",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "8a5a53bb-0ea",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "What you should see:"
+          },
+          {
+            "_key": "9e084524-a4a",
+            "_type": "span",
+            "marks": [],
+            "text": " The webcam feed as before. The model loads in the background. We'll start using it in the next step."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "581b3a4d-136",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "d2e696bc-2ed",
+            "_type": "span",
+            "marks": [],
+            "text": "Step 4: Detect the Face and Draw Iris Dots"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "7fedb6ca-f1c",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "017d5f39-a21",
+            "_type": "span",
+            "marks": [],
+            "text": "Now the fun part. We set up a "
+          },
+          {
+            "_key": "29fb5b87-c79",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "requestAnimationFrame"
+          },
+          {
+            "_key": "f6a3b26d-f5a",
+            "_type": "span",
+            "marks": [],
+            "text": " loop that feeds each video frame to the landmarker. It returns 478 landmark points on your face, but we only need a handful."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "1150da17-a88",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "24272e50-e52",
+            "_type": "span",
+            "marks": [],
+            "text": "Let's create a "
+          },
+          {
+            "_key": "17ab78a6-50d",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "FACE"
+          },
+          {
+            "_key": "cbbabbbd-38d",
+            "_type": "span",
+            "marks": [],
+            "text": " object to store the landmark indices we care about. This way we never have to remember that 468 is the left iris or that 13 is the upper lip. We just write "
+          },
+          {
+            "_key": "4515a61d-9bb",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "FACE.iris.left"
+          },
+          {
+            "_key": "34381f56-efc",
+            "_type": "span",
+            "marks": [],
+            "text": " or "
+          },
+          {
+            "_key": "dc8dc8de-65b",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "FACE.mouth.upperLip"
+          },
+          {
+            "_key": "760acfed-b77",
+            "_type": "span",
+            "marks": [],
+            "text": ". If you've used the "
+          },
+          {
+            "_key": "f579c43b-cb6",
+            "_type": "span",
+            "marks": ["654c27d3-082"],
+            "text": "Face Mesh Landmarks"
+          },
+          {
+            "_key": "7da3ce23-904",
+            "_type": "span",
+            "marks": [],
+            "text": " reference, you'll recognize the region names."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "654c27d3-082",
+            "_type": "link",
+            "href": "/blog/mediapipe-face-mesh-landmarks"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "9c8f7858-49b",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "8a26bb66-9e7",
+            "_type": "span",
+            "marks": [],
+            "text": "Each landmark gives us "
+          },
+          {
+            "_key": "06bf42e6-31c",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "x"
+          },
+          {
+            "_key": "65143969-546",
+            "_type": "span",
+            "marks": [],
+            "text": " and "
+          },
+          {
+            "_key": "5b1132b1-368",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "y"
+          },
+          {
+            "_key": "cd5fced4-0e0",
+            "_type": "span",
+            "marks": [],
+            "text": " as values between 0 and 1, so we multiply by the canvas dimensions to get pixel coordinates."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "fcf8d03e-6ec",
+        "_type": "codeBlock",
+        "code": "// Named to match the Face Mesh Landmarks reference\n// See: https://www.sanderdesnaijer.com/blog/mediapipe-face-mesh-landmarks\nconst FACE = {\n  iris:     { left: 468, right: 473 },\n  mouth:    { upperLip: 13, lowerLip: 14 },\n  eyebrows: { left: 52, right: 282 },\n  forehead: { top: 10 },\n  jaw:      { chin: 152 },\n};\n\nconst HAND = {\n  indexFingerTip: 8,\n};\n\nfunction toPx(p) {\n  return { x: p.x * fx.width, y: p.y * fx.height };\n}\n\nlet lastTime = -1;\n\nfunction loop() {\n  requestAnimationFrame(loop);\n  if (!faceLandmarker || video.readyState < 2) return;\n\n  const now = performance.now();\n  if (now <= lastTime) return;\n  lastTime = now;\n\n  const faceRes = faceLandmarker.detectForVideo(video, now);\n  ctx.clearRect(0, 0, fx.width, fx.height);\n\n  if (!faceRes.faceLandmarks?.length) return;\n  const lm = faceRes.faceLandmarks[0];\n\n  // Draw red dots on both irises\n  for (const idx of [FACE.iris.left, FACE.iris.right]) {\n    const p = toPx(lm[idx]);\n    ctx.fillStyle = \"red\";\n    ctx.beginPath();\n    ctx.arc(p.x, p.y, 6, 0, Math.PI * 2);\n    ctx.fill();\n  }\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "4af502fd-b5a",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "52d78f48-31f",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "What you should see:"
+          },
+          {
+            "_key": "f6e130ef-37d",
+            "_type": "span",
+            "marks": [],
+            "text": " Two red dots tracking your irises in real time. Move your head around and they follow."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "ca16bf33-210",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "23f1cef5-2b9",
+            "_type": "span",
+            "marks": ["7dd98658-a95"],
+            "text": "Try this step live"
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "7dd98658-a95",
+            "_type": "link",
+            "href": "https://demos.sanderdesnaijer.com/demos/laser-eyes/laser-eyes-steps.html?step=4"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "91415a6c-aac",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "9761e91f-f81",
+            "_type": "span",
+            "marks": [],
+            "text": "Step 5: Detect Mouth Open/Close"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "cc7d1bfc-e4e",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "19995c5a-cc2",
+            "_type": "span",
+            "marks": [],
+            "text": "We need a trigger for the lasers. Opening your mouth will fire them."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "7b61eefa-451",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "5d841a8f-6b1",
+            "_type": "span",
+            "marks": [],
+            "text": "The detection is simple: measure the vertical distance between "
+          },
+          {
+            "_key": "0d6f1c45-0ba",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "FACE.mouth.upperLip"
+          },
+          {
+            "_key": "678452e1-29a",
+            "_type": "span",
+            "marks": [],
+            "text": " (landmark 13) and "
+          },
+          {
+            "_key": "2909aa3a-d5d",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "FACE.mouth.lowerLip"
+          },
+          {
+            "_key": "02acbfe2-dd5",
+            "_type": "span",
+            "marks": [],
+            "text": " (landmark 14), then normalize by face height. Normalizing by the distance from forehead to chin makes it work regardless of how close or far you are from the camera."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "ef98c471-656",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "b311901d-137",
+            "_type": "span",
+            "marks": [],
+            "text": "A threshold of about "
+          },
+          {
+            "_key": "f5cbdc0d-9ee",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "0.035"
+          },
+          {
+            "_key": "f113d2c4-8ed",
+            "_type": "span",
+            "marks": [],
+            "text": " works well. Below that your mouth is closed, above it you're open."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "54a1b958-c3d",
+        "_type": "codeBlock",
+        "code": "const MOUTH_OPEN = 0.035;\n\nfunction faceHeight(lm) {\n  return Math.abs(lm[FACE.jaw.chin].y - lm[FACE.forehead.top].y);\n}\n\nfunction mouthOpen(lm) {\n  const fh = faceHeight(lm);\n  const dist =\n    Math.abs(lm[FACE.mouth.upperLip].y - lm[FACE.mouth.lowerLip].y) / fh;\n  return { open: dist > MOUTH_OPEN, value: dist };\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "0e6772f9-23d",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "16e24a11-fb3",
+            "_type": "span",
+            "marks": [],
+            "text": "To test it, change the iris dot color based on mouth state. In the loop, replace the iris drawing with:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "fb72aaaf-135",
+        "_type": "codeBlock",
+        "code": "const mouth = mouthOpen(lm);\n\nfor (const idx of [FACE.iris.left, FACE.iris.right]) {\n  const p = toPx(lm[idx]);\n  ctx.fillStyle = mouth.open ? \"lime\" : \"red\";\n  ctx.beginPath();\n  ctx.arc(p.x, p.y, 6, 0, Math.PI * 2);\n  ctx.fill();\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "aa3d4b57-769",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "d10afc9f-50b",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "What you should see:"
+          },
+          {
+            "_key": "465855fe-fb2",
+            "_type": "span",
+            "marks": [],
+            "text": " Red iris dots that turn green when you open your mouth. Close your mouth and they go back to red."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "298ed424-5e1",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "da026e0c-dfe",
+            "_type": "span",
+            "marks": [],
+            "text": "Step 6: Add the HandLandmarker"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "c3ac44ec-4a6",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "3d5ac57d-6f2",
+            "_type": "span",
+            "marks": [],
+            "text": "The lasers need a target. We'll use your index fingertip (landmark 8) for that. We create the "
+          },
+          {
+            "_key": "307f12aa-2cf",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "HandLandmarker"
+          },
+          {
+            "_key": "12a8287f-817",
+            "_type": "span",
+            "marks": [],
+            "text": " the same way as the face one, sharing the same WASM fileset. "
+          },
+          {
+            "_key": "245be8aa-df0",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "numHands: 2"
+          },
+          {
+            "_key": "e04206e0-9a3",
+            "_type": "span",
+            "marks": [],
+            "text": " lets us track both hands."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "ff66adcb-d52",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "08fdc6be-85f",
+            "_type": "span",
+            "marks": [],
+            "text": "Update the import to include "
+          },
+          {
+            "_key": "cb007a33-474",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "HandLandmarker"
+          },
+          {
+            "_key": "aa4ddef3-5bd",
+            "_type": "span",
+            "marks": [],
+            "text": ":"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "2139987f-eef",
+        "_type": "codeBlock",
+        "code": "import {\n  FaceLandmarker,\n  HandLandmarker,\n  FilesetResolver,\n} from \"https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs\";",
+        "language": "javascript"
+      },
+      {
+        "_key": "5ce471f1-0c3",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "ef0edb2f-b19",
+            "_type": "span",
+            "marks": [],
+            "text": "Add the hand landmarker creation inside "
+          },
+          {
+            "_key": "fc90f17f-040",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "startMediaPipe()"
+          },
+          {
+            "_key": "899d0521-068",
+            "_type": "span",
+            "marks": [],
+            "text": ":"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "62c65a06-16d",
+        "_type": "codeBlock",
+        "code": "let handLandmarker;\n\n// Inside startMediaPipe, after creating faceLandmarker:\nhandLandmarker = await HandLandmarker.createFromOptions(fileset, {\n  baseOptions: {\n    modelAssetPath:\n      \"https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task\",\n    delegate: \"GPU\",\n  },\n  runningMode: \"VIDEO\",\n  numHands: 2,\n});",
+        "language": "javascript"
+      },
+      {
+        "_key": "bba8fdbf-638",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "3c390acc-387",
+            "_type": "span",
+            "marks": [],
+            "text": "In the loop, detect hands alongside the face and draw white dots on the fingertips:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "a72a77ec-63b",
+        "_type": "codeBlock",
+        "code": "const handRes = handLandmarker.detectForVideo(video, now);\nconst hasHand = handRes.landmarks && handRes.landmarks.length > 0;\n\nif (hasHand) {\n  for (let i = 0; i < handRes.landmarks.length; i++) {\n    const fingerTip = toPx(handRes.landmarks[i][HAND.indexFingerTip]);\n    ctx.fillStyle = \"white\";\n    ctx.beginPath();\n    ctx.arc(fingerTip.x, fingerTip.y, 8, 0, Math.PI * 2);\n    ctx.fill();\n  }\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "494ab7c0-845",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "6f55edfb-5d9",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "What you should see:"
+          },
+          {
+            "_key": "be1a95ab-3df",
+            "_type": "span",
+            "marks": [],
+            "text": " Red/green iris dots plus white dots tracking your index fingertips. Both trackers running together on every frame."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "92bd7415-c64",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "f3010ea1-5cc",
+            "_type": "span",
+            "marks": [],
+            "text": "Step 7: Draw Laser Beams"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "0e15000c-a48",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "b4f4e7c3-694",
+            "_type": "span",
+            "marks": [],
+            "text": "Here's where it comes together. When your mouth is open AND at least one hand is visible, we fire lasers from both irises to the fingertip."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "6cea9875-7f9",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "fe143462-dd3",
+            "_type": "span",
+            "marks": [],
+            "text": "The laser is three lines drawn on top of each other: a thick outer red glow, a medium orange layer, and a thin white core. The "
+          },
+          {
+            "_key": "b330114c-312",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "shadowBlur"
+          },
+          {
+            "_key": "79de5ce7-694",
+            "_type": "span",
+            "marks": [],
+            "text": " and "
+          },
+          {
+            "_key": "46c8844b-ff2",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "shadowColor"
+          },
+          {
+            "_key": "ee938294-288",
+            "_type": "span",
+            "marks": [],
+            "text": " properties on the canvas context give us that bloom effect for free."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "70e6b3b2-b12",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "e15cb62d-c99",
+            "_type": "span",
+            "marks": [],
+            "text": "With two hands, we sort them by x position and send each eye's laser to the nearest finger."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "ec3597c6-a5e",
+        "_type": "codeBlock",
+        "code": "function drawLaser(fromN, toN) {\n  const from = toPx(fromN);\n  const to   = toPx(toN);\n\n  // Outer red glow\n  ctx.strokeStyle = \"rgba(255, 30, 30, 0.55)\";\n  ctx.lineWidth   = 28;\n  ctx.shadowBlur  = 35;\n  ctx.shadowColor = \"red\";\n  ctx.lineCap     = \"round\";\n  ctx.beginPath();\n  ctx.moveTo(from.x, from.y);\n  ctx.lineTo(to.x, to.y);\n  ctx.stroke();\n\n  // Mid orange\n  ctx.strokeStyle = \"rgba(255, 140, 50, 0.85)\";\n  ctx.lineWidth   = 12;\n  ctx.shadowBlur  = 18;\n  ctx.shadowColor = \"orange\";\n  ctx.beginPath();\n  ctx.moveTo(from.x, from.y);\n  ctx.lineTo(to.x, to.y);\n  ctx.stroke();\n\n  // Hot white core\n  ctx.strokeStyle = \"white\";\n  ctx.lineWidth   = 3;\n  ctx.shadowBlur  = 0;\n  ctx.beginPath();\n  ctx.moveTo(from.x, from.y);\n  ctx.lineTo(to.x, to.y);\n  ctx.stroke();\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "afff50d4-d5a",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "f3429d7d-673",
+            "_type": "span",
+            "marks": [],
+            "text": "Now update the loop to fire the lasers. Remove the debug iris dots and fingertip dots from earlier steps, and replace them with the real logic:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "d49e8a1a-95e",
+        "_type": "codeBlock",
+        "code": "const mouth = mouthOpen(lm);\nconst handCount = hasHand ? handRes.landmarks.length : 0;\nconst firing = mouth.open && hasHand;\n\n// Build a list of hands with their fingertip positions\nconst hands = [];\nfor (let i = 0; i < handCount; i++) {\n  const label = handRes.handednesses[i][0].categoryName;\n  hands.push({ label, finger: handRes.landmarks[i][HAND.indexFingerTip] });\n}\n\nif (firing) {\n  if (handCount === 1) {\n    // Both eyes aim at the single finger\n    drawLaser(lm[FACE.iris.left], hands[0].finger);\n    drawLaser(lm[FACE.iris.right], hands[0].finger);\n  } else {\n    // Sort by x so left eye aims at leftmost finger\n    const sorted = [...hands].sort((a, b) => a.finger.x - b.finger.x);\n    drawLaser(lm[FACE.iris.left], sorted[0].finger);\n    drawLaser(lm[FACE.iris.right], sorted[1].finger);\n  }\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "72d7b3e9-2cc",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "37003f05-a4e",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "What you should see:"
+          },
+          {
+            "_key": "1c417df5-70b",
+            "_type": "span",
+            "marks": [],
+            "text": " Open your mouth while holding up a hand and red laser beams shoot from your eyes to your fingertip. Two hands? Each eye picks the nearest finger."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "cd4f9772-751",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "edb61755-22c",
+            "_type": "span",
+            "marks": ["a53b8ae5-552"],
+            "text": "Try this step live"
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "a53b8ae5-552",
+            "_type": "link",
+            "href": "https://demos.sanderdesnaijer.com/demos/laser-eyes/laser-eyes-steps.html?step=7"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "c3e9d05e-495",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "4182205e-cf4",
+            "_type": "span",
+            "marks": [],
+            "text": "Step 8: Eyebrow Glow Pupils"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "0263c72c-aea",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "0ef4fb52-4d1",
+            "_type": "span",
+            "marks": [],
+            "text": "Time for the Terminator look. When you raise your eyebrows, your pupils glow red. This works independently from the lasers, so you can do the menacing red-eye look without firing."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "0690278c-508",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "a57ecabb-84b",
+            "_type": "span",
+            "marks": [],
+            "text": "We measure the distance from each eyebrow peak ("
+          },
+          {
+            "_key": "47d67726-888",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "FACE.eyebrows.left"
+          },
+          {
+            "_key": "b7613537-7a5",
+            "_type": "span",
+            "marks": [],
+            "text": " at landmark 52, "
+          },
+          {
+            "_key": "ffda7a12-d72",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "FACE.eyebrows.right"
+          },
+          {
+            "_key": "edb5a770-39b",
+            "_type": "span",
+            "marks": [],
+            "text": " at 282) to the corresponding iris center. The y axis increases downward, so a raised eyebrow has a larger gap. Normalize by face height and check against a threshold of "
+          },
+          {
+            "_key": "202e160c-f0e",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "0.11"
+          },
+          {
+            "_key": "d22ddf67-639",
+            "_type": "span",
+            "marks": [],
+            "text": "."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "9c4f7239-657",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "18827c17-857",
+            "_type": "span",
+            "marks": [],
+            "text": "The pupil glow is three concentric circles: a dark red outer disc with a soft shadow, a bright red inner disc, and a tiny white hot core. Simple, but it reads well on camera."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "aa44aeec-3da",
+        "_type": "codeBlock",
+        "code": "const EYEBROW_RAISE = 0.11;\n\nfunction eyebrowRaise(lm) {\n  const fh = faceHeight(lm);\n  const leftEye  = lm[FACE.iris.left];\n  const rightEye = lm[FACE.iris.right];\n  const leftBrow  = lm[FACE.eyebrows.left];\n  const rightBrow = lm[FACE.eyebrows.right];\n\n  const leftGap  = (leftEye.y - leftBrow.y) / fh;\n  const rightGap = (rightEye.y - rightBrow.y) / fh;\n  const avg = (leftGap + rightGap) / 2;\n  return { raised: avg > EYEBROW_RAISE, value: avg };\n}\n\nfunction drawPupilGlow(irisN) {\n  const p = toPx(irisN);\n\n  // Dark red outer disc\n  ctx.shadowBlur  = 10;\n  ctx.shadowColor = \"rgba(255, 0, 0, 0.5)\";\n  ctx.fillStyle   = \"rgba(120, 0, 0, 0.95)\";\n  ctx.beginPath();\n  ctx.arc(p.x, p.y, 9, 0, Math.PI * 2);\n  ctx.fill();\n\n  // Bright red inner disc\n  ctx.shadowBlur  = 6;\n  ctx.shadowColor = \"rgba(255, 40, 40, 0.8)\";\n  ctx.fillStyle   = \"rgba(255, 0, 0, 1)\";\n  ctx.beginPath();\n  ctx.arc(p.x, p.y, 4, 0, Math.PI * 2);\n  ctx.fill();\n\n  // White hot core\n  ctx.shadowBlur = 0;\n  ctx.fillStyle  = \"rgba(255, 255, 255, 0.85)\";\n  ctx.beginPath();\n  ctx.arc(p.x, p.y, 1.8, 0, Math.PI * 2);\n  ctx.fill();\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "868162ad-acc",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "9f8fa110-ae9",
+            "_type": "span",
+            "marks": [],
+            "text": "In the loop, check for raised eyebrows before the firing logic:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "3091cdb5-a2b",
+        "_type": "codeBlock",
+        "code": "const brows = eyebrowRaise(lm);\nif (brows.raised) {\n  drawPupilGlow(lm[FACE.iris.left]);\n  drawPupilGlow(lm[FACE.iris.right]);\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "eb44b548-88e",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "29fe46f9-7f3",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "What you should see:"
+          },
+          {
+            "_key": "f4914e98-2cf",
+            "_type": "span",
+            "marks": [],
+            "text": " Raise your eyebrows and your pupils glow red. Lower them and the glow disappears. Combine with the lasers for the full effect."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "75b889e9-6bd",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "a2a0a6b9-8ea",
+            "_type": "span",
+            "marks": [],
+            "text": "Step 9: Fire Particles at the Impact Point"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "4aee81d1-5dc",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "d0185c6c-c46",
+            "_type": "span",
+            "marks": [],
+            "text": "Now the best part. Lasers need impact. Let's add fire where the beams hit your fingers."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "60cd26d5-9a4",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "f4065c6c-32b",
+            "_type": "span",
+            "marks": [],
+            "text": "Each frame we spawn particles at the fingertip position. They drift upward with a bit of random velocity, shrink, and fade. For the color we use HSL instead of RGB. The hue starts around 60 (orange/yellow) when a particle is born and drops toward 15 (deep red) as it dies, giving us that natural fire color shift without any manual RGB mixing."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "c0e50cbe-7a2",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "40091ceb-660",
+            "_type": "span",
+            "marks": [],
+            "text": "The key trick: "
+          },
+          {
+            "_key": "e383742e-d40",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "globalCompositeOperation: \"lighter\""
+          },
+          {
+            "_key": "38083400-774",
+            "_type": "span",
+            "marks": [],
+            "text": " makes overlapping particles add their brightness together instead of covering each other. Where particles cluster, the fire glows hotter. That's what makes it look real."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "bffc905d-e64",
+        "_type": "codeBlock",
+        "code": "const FIRE_PER_FRAME = 12;\nconst particles = [];\n\nfunction spawnFire(x, y, count) {\n  for (let i = 0; i < count; i++) {\n    particles.push({\n      x: x + (Math.random() - 0.5) * 30,\n      y: y + (Math.random() - 0.5) * 30,\n      vx: (Math.random() - 0.5) * 2.5,\n      vy: -Math.random() * 1.5 - 0.5,\n      life: 1,\n      size: Math.random() * 14 + 10,\n    });\n  }\n}\n\nfunction updateAndDrawFire() {\n  ctx.globalCompositeOperation = \"lighter\";\n  for (let i = particles.length - 1; i >= 0; i--) {\n    const p = particles[i];\n    p.x  += p.vx;\n    p.y  += p.vy;\n    p.vy -= 0.03;         // drift upward\n    p.vx *= 0.98;         // slow down horizontally\n    p.life -= 0.012;\n    if (p.life <= 0) { particles.splice(i, 1); continue; }\n\n    const hue = 15 + p.life * 45;  // ~60 (orange) → 15 (red)\n    ctx.fillStyle = `hsla(${hue}, 100%, 60%, ${p.life * 0.85})`;\n    ctx.beginPath();\n    ctx.arc(p.x, p.y, p.size * p.life, 0, Math.PI * 2);\n    ctx.fill();\n  }\n  ctx.globalCompositeOperation = \"source-over\";\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "876d9eff-4f9",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "d0d517ca-22b",
+            "_type": "span",
+            "marks": [],
+            "text": "In the firing block, spawn fire at each fingertip after drawing the lasers:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "4428cb21-09c",
+        "_type": "codeBlock",
+        "code": "if (firing) {\n  if (handCount === 1) {\n    drawLaser(lm[FACE.iris.left], hands[0].finger);\n    drawLaser(lm[FACE.iris.right], hands[0].finger);\n    const fingerPx = toPx(hands[0].finger);\n    spawnFire(fingerPx.x, fingerPx.y, FIRE_PER_FRAME);\n  } else {\n    const sorted = [...hands].sort((a, b) => a.finger.x - b.finger.x);\n    drawLaser(lm[FACE.iris.left], sorted[0].finger);\n    drawLaser(lm[FACE.iris.right], sorted[1].finger);\n    const f0 = toPx(sorted[0].finger);\n    const f1 = toPx(sorted[1].finger);\n    spawnFire(f0.x, f0.y, FIRE_PER_FRAME);\n    spawnFire(f1.x, f1.y, FIRE_PER_FRAME);\n  }\n}\n\n// Always update particles (even when not firing, so existing ones fade out)\nupdateAndDrawFire();",
+        "language": "javascript"
+      },
+      {
+        "_key": "5e37df49-a40",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "a5f8af7f-3b5",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "What you should see:"
+          },
+          {
+            "_key": "f6dd919c-ab8",
+            "_type": "span",
+            "marks": [],
+            "text": " The full effect. Raise eyebrows for glowing red pupils. Open your mouth with a hand up and lasers fire with fiery explosions on your fingertips."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "ef7e7d39-a5b",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "1345ae5c-e64",
+            "_type": "span",
+            "marks": [],
+            "text": "Step 10: Keep the Beam Steady"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "18287f5e-bd8",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "6989e576-a8a",
+            "_type": "span",
+            "marks": [],
+            "text": "Play with it for a minute and you'll notice the laser sometimes cuts out for a frame or two, even though your finger is clearly in view. There are two reasons."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "d7fbe858-422",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "1860d8c6-da9",
+            "_type": "span",
+            "marks": [],
+            "text": "The first is the mouth check. A single threshold means that when your mouth hovers right around "
+          },
+          {
+            "_key": "5879cd38-3e5",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "0.035"
+          },
+          {
+            "_key": "de94c80f-435",
+            "_type": "span",
+            "marks": [],
+            "text": ", tiny jitter in the landmarks flips it between open and closed every few frames. The fix is hysteresis: use one threshold to open and a lower one to close. Once the mouth counts as open, it stays open until you really close it."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "a86549f7-013",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "8d2981dc-2da",
+            "_type": "span",
+            "marks": [],
+            "text": "The second is the hand tracker. When you move your finger fast, the webcam frame gets motion blur and the HandLandmarker misses the hand for a frame. Without a hand there's no target, so the laser switches off. We fix this by remembering the last good result and reusing it for a short grace period, 250 milliseconds is plenty. The same trick works for the face."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "8104fe5e-1ad",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "9000f4be-a11",
+            "_type": "span",
+            "marks": [],
+            "text": "With two hands there's a catch. If you remember the hands as one list, a frame where only one of the two hands is found replaces that list with a single hand, and both beams jump to the same finger for a frame before snapping back. So each hand gets its own \"last seen\" time. A new detection takes the place of the closest hand from the previous frame, and a hand that's missing is kept around until its own grace period runs out."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "d1e37ef6-326",
+        "_type": "codeBlock",
+        "code": "const MOUTH_OPEN  = 0.035;\nconst MOUTH_CLOSE = 0.022;\nconst TRACKING_GRACE_MS = 250;\n\nlet mouthIsOpen = false;\n\nfunction mouthOpen(lm) {\n  const fh = faceHeight(lm);\n  const dist =\n    Math.abs(lm[FACE.mouth.upperLip].y - lm[FACE.mouth.lowerLip].y) / fh;\n  // Open above MOUTH_OPEN, closed below MOUTH_CLOSE, otherwise keep the last state\n  if (dist > MOUTH_OPEN) mouthIsOpen = true;\n  else if (dist < MOUTH_CLOSE) mouthIsOpen = false;\n  return { open: mouthIsOpen, value: dist };\n}\n\nlet trackedHands = []; // [{ finger, seen }], at most two\n\nfunction trackHands(fingers, now) {\n  const previous = [...trackedHands];\n  const next = [];\n  for (const finger of fingers) {\n    // This detection replaces the closest hand we were already tracking\n    let best = -1;\n    let bestDist = Infinity;\n    previous.forEach((h, i) => {\n      const d = Math.hypot(h.finger.x - finger.x, h.finger.y - finger.y);\n      if (d < bestDist) {\n        bestDist = d;\n        best = i;\n      }\n    });\n    if (best !== -1) previous.splice(best, 1);\n    next.push({ finger, seen: now });\n  }\n  // Hands missing from this frame stay for a short grace period\n  for (const h of previous) {\n    if (now - h.seen < TRACKING_GRACE_MS) next.push(h);\n  }\n  trackedHands = next.slice(0, 2);\n  return trackedHands;\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "624fdaad-828",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "778254e8-9d3",
+            "_type": "span",
+            "marks": [],
+            "text": "In the loop, replace the code that builds the "
+          },
+          {
+            "_key": "6b02cb40-dff",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "hands"
+          },
+          {
+            "_key": "4361dc55-89a",
+            "_type": "span",
+            "marks": [],
+            "text": " list:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "feaffda5-cf7",
+        "_type": "codeBlock",
+        "code": "const fingers = (handRes.landmarks || []).map(\n  (landmarks) => landmarks[HAND.indexFingerTip]\n);\nconst hands = trackHands(fingers, now);\nconst handCount = hands.length;\nconst firing = mouth.open && handCount > 0;",
+        "language": "javascript"
+      },
+      {
+        "_key": "79165193-dfe",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "0129ca88-36b",
+            "_type": "span",
+            "marks": [],
+            "text": "While we're here, the firing code can get simpler too. Instead of relying on which landmark is the \"left\" iris, sort both eyes and both fingers by their x position and pair them up. The eye on the left of the frame always aims at the finger on the left, so the beams never cross, and one loop covers the one-hand and two-hand case:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "fb213c3b-ad5",
+        "_type": "codeBlock",
+        "code": "if (firing) {\n  const eyes = [lm[FACE.iris.left], lm[FACE.iris.right]].sort((a, b) => a.x - b.x);\n  const targets = hands.map((h) => h.finger).sort((a, b) => a.x - b.x);\n  eyes.forEach((eye, i) => drawLaser(eye, targets[Math.min(i, targets.length - 1)]));\n  for (const target of targets) {\n    const p = toPx(target);\n    spawnFire(p.x, p.y, FIRE_PER_FRAME);\n  }\n}",
+        "language": "javascript"
+      },
+      {
+        "_key": "a23229bb-0ee",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "1e6aeace-038",
+            "_type": "span",
+            "marks": [],
+            "text": "A quarter of a second is short enough that the beam still stops almost right away when you really drop your hand, but long enough to hide a blurry frame."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "0486ac48-550",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "a1d13e4c-31e",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "What you should see:"
+          },
+          {
+            "_key": "0aaa39b3-44a",
+            "_type": "span",
+            "marks": [],
+            "text": " A beam that stays on while you sweep your finger around, also with two hands up, and only switches off when you close your mouth or take your hand away."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "4f8138ce-5a4",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "9a2239db-211",
+            "_type": "span",
+            "marks": ["230b588b-1b9"],
+            "text": "Try this step live"
+          },
+          {
+            "_key": "474ce99b-4e5",
+            "_type": "span",
+            "marks": [],
+            "text": " or "
+          },
+          {
+            "_key": "0cba7c9a-bb7",
+            "_type": "span",
+            "marks": ["eb5918ef-c25"],
+            "text": "try the finished demo"
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "230b588b-1b9",
+            "_type": "link",
+            "href": "https://demos.sanderdesnaijer.com/demos/laser-eyes/laser-eyes-steps.html?step=10"
+          },
+          {
+            "_key": "eb5918ef-c25",
+            "_type": "link",
+            "href": "https://demos.sanderdesnaijer.com/demos/laser-eyes/"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "f4dcacc1-a01",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "dcc3b2aa-968",
+            "_type": "span",
+            "marks": [],
+            "text": "Putting It All Together"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "909d7bff-f55",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "da9b4022-29c",
+            "_type": "span",
+            "marks": [],
+            "text": "The final "
+          },
+          {
+            "_key": "de6b6123-fa8",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "initialize"
+          },
+          {
+            "_key": "be0428e3-a55",
+            "_type": "span",
+            "marks": [],
+            "text": " function ties everything together: load the models, start the camera, then kick off the loop."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "3d7ca263-b3a",
+        "_type": "codeBlock",
+        "code": "async function initialize() {\n  try {\n    status.textContent = \"Loading models...\";\n    await startMediaPipe();\n    status.textContent = \"Starting camera...\";\n    await startCamera();\n    status.textContent = \"\";\n    status.remove();\n    loop();\n  } catch (err) {\n    status.textContent = \"Error: \" + err.message;\n    console.error(err);\n  }\n}\n\ninitialize();",
+        "language": "javascript"
+      },
+      {
+        "_key": "fd73ce29-301",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "569e38e8-158",
+            "_type": "span",
+            "marks": [],
+            "text": "The live demo adds one extra: a loading bar. The model files are about 11 MB together, and on a slow connection the first visit can take a while, so a plain \"Loading models...\" text looks like the page is stuck. The demo downloads both models in parallel with "
+          },
+          {
+            "_key": "6c0650e4-8ce",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "fetch()"
+          },
+          {
+            "_key": "4cbe2ad6-73a",
+            "_type": "span",
+            "marks": [],
+            "text": ", reads the response stream to show real progress in megabytes, and passes the bytes to MediaPipe with "
+          },
+          {
+            "_key": "ba8cfcaa-3ef",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "modelAssetBuffer"
+          },
+          {
+            "_key": "851c0b85-268",
+            "_type": "span",
+            "marks": [],
+            "text": " instead of "
+          },
+          {
+            "_key": "74449ed9-3e2",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "modelAssetPath"
+          },
+          {
+            "_key": "b0c486fa-e7b",
+            "_type": "span",
+            "marks": [],
+            "text": ". It's all in "
+          },
+          {
+            "_key": "8ddca24a-028",
+            "_type": "span",
+            "marks": ["b23c47a7-84c", "code"],
+            "text": "loader.js"
+          },
+          {
+            "_key": "acf1958a-5e1",
+            "_type": "span",
+            "marks": [],
+            "text": " if you want the same in your own project."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "b23c47a7-84c",
+            "_type": "link",
+            "href": "https://github.com/sanderdesnaijer/demos/tree/main/demos/laser-eyes/loader.js"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "f5d414cd-4ea",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "ea158579-e20",
+            "_type": "span",
+            "marks": [],
+            "text": "You can grab the "
+          },
+          {
+            "_key": "1f588a69-0f1",
+            "_type": "span",
+            "marks": ["1a67affd-240"],
+            "text": "complete source code"
+          },
+          {
+            "_key": "056db13d-3ce",
+            "_type": "span",
+            "marks": [],
+            "text": " or walk through each step interactively in the "
+          },
+          {
+            "_key": "c98ecbae-869",
+            "_type": "span",
+            "marks": ["e3121b32-c3c"],
+            "text": "step-by-step tutorial"
+          },
+          {
+            "_key": "b6280383-711",
+            "_type": "span",
+            "marks": [],
+            "text": "."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "1a67affd-240",
+            "_type": "link",
+            "href": "https://github.com/sanderdesnaijer/demos/tree/main/demos/laser-eyes"
+          },
+          {
+            "_key": "e3121b32-c3c",
+            "_type": "link",
+            "href": "https://demos.sanderdesnaijer.com/demos/laser-eyes/laser-eyes-steps.html"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "8144cc57-148",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "3dac55c8-79b",
+            "_type": "span",
+            "marks": [],
+            "text": "From Demo to Game: Laser Eyes in Pug's Hunt"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "6988b3b8-f05",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "918876d1-37a",
+            "_type": "span",
+            "marks": [],
+            "text": "This demo started as a side experiment, but it didn't stay one. "
+          },
+          {
+            "_key": "4f6b701e-498",
+            "_type": "span",
+            "marks": ["8237bddf-fe7"],
+            "text": "Pug's Hunt"
+          },
+          {
+            "_key": "f33d8529-840",
+            "_type": "span",
+            "marks": [],
+            "text": " is my webcam version of a classic duck hunting game, where your hand replaces the light gun and opening your mouth pulls the trigger. Since Season 1, Laser Eyes is a weapon you can pick in the menu."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "8237bddf-fe7",
+            "_type": "link",
+            "href": "/projects/pug-s-hunt-a-webcam-controlled-duck-hunt-built-with-hand-tracking"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "7bfd5612-ac3",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "619b778a-8d0",
+            "_type": "span",
+            "marks": [],
+            "text": "The controls will feel familiar after this tutorial. You aim with your hand, open your mouth to fire a beam from the pug's eyes, and hold it on a duck until it roasts. Raise your eyebrows and the pug in the panel raises its eyebrows with you. The game adds a few things a demo doesn't need: a heat meter that shows how close a duck is to roasting, a cooling phase when the beam lets go, and separate leaderboards for Laser Eyes so the scores don't mix with the classic weapon."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "34beb80d-261",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "44902e49-405",
+            "_type": "span",
+            "marks": [],
+            "text": "The core is still the same handful of landmarks from this tutorial: the irises, the lips, the eyebrows, and your index fingertip. Turning a demo into a game was mostly about everything around them, like tuning the thresholds for faces and webcams I had never tested, and making sure a score can be checked on the server."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "4513603e-7de",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "6ce78107-d5f",
+            "_type": "span",
+            "marks": [],
+            "text": "One thing did change under the hood. The eyebrow check in Step 8 divides by face height, and in recorded webcam footage a nodding head or an open jaw changes that height enough to read as raised eyebrows. In the game the eyebrow lift is measured from the line between the outer eye corners instead, which stays put when you nod or talk."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "56d69865-827",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "38e38633-7f2",
+            "_type": "span",
+            "marks": [],
+            "text": "Want to skip the menu? This link opens the game with Laser Eyes already selected:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "ef959371-561",
+        "_type": "codeBlock",
+        "code": "https://pugshunt.com/play?weapon=laser",
+        "language": "text"
+      },
+      {
+        "_key": "d4293ac6-770",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "b1163521-6d2",
+            "_type": "span",
+            "marks": ["7a8a29df-b75"],
+            "text": "Play Pug's Hunt with Laser Eyes"
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "7a8a29df-b75",
+            "_type": "link",
+            "href": "https://pugshunt.com/play?weapon=laser"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "51242439-d34",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "632437d0-ea4",
+            "_type": "span",
+            "marks": [],
+            "text": "Performance Tips"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "ace7a47f-d32",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "b7e04417-7a7",
+            "_type": "span",
+            "marks": [],
+            "text": "If things run slow, these help the most:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "d73ec385-ae0",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "8ce1caba-be5",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "Reduce fire particles."
+          },
+          {
+            "_key": "f3dec8d2-39f",
+            "_type": "span",
+            "marks": [],
+            "text": " Lower "
+          },
+          {
+            "_key": "12834932-8dd",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "FIRE_PER_FRAME"
+          },
+          {
+            "_key": "dc74f085-7e9",
+            "_type": "span",
+            "marks": [],
+            "text": " from 12 to 6 on older machines. The visual difference is subtle but the frame rate impact is big."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "86477342-9f5",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "c4800a66-13f",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "One hand only."
+          },
+          {
+            "_key": "ac67a969-5c0",
+            "_type": "span",
+            "marks": [],
+            "text": " Change "
+          },
+          {
+            "_key": "38cd0574-bc6",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "numHands: 2"
+          },
+          {
+            "_key": "23a00181-c22",
+            "_type": "span",
+            "marks": [],
+            "text": " to "
+          },
+          {
+            "_key": "12c84ccc-703",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "numHands: 1"
+          },
+          {
+            "_key": "97931267-1ad",
+            "_type": "span",
+            "marks": [],
+            "text": " if you don't need both hands. Detection time roughly halves."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "5d97aa74-133",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "ac7ea5e7-c85",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "Skip shadowBlur on particles."
+          },
+          {
+            "_key": "024c81ec-2a9",
+            "_type": "span",
+            "marks": [],
+            "text": " Canvas "
+          },
+          {
+            "_key": "490757d7-b77",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "shadowBlur"
+          },
+          {
+            "_key": "ccf6d374-278",
+            "_type": "span",
+            "marks": [],
+            "text": " forces a full GPU blur pass per draw call. We use it on the laser lines (only 2-6 calls per frame), but never on individual particles."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "a6a0e2a9-53f",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "987c31cb-514",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "Tweak thresholds."
+          },
+          {
+            "_key": "387ea785-bcb",
+            "_type": "span",
+            "marks": [],
+            "text": " The "
+          },
+          {
+            "_key": "9a29a293-8ab",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "MOUTH_OPEN"
+          },
+          {
+            "_key": "60fdc179-456",
+            "_type": "span",
+            "marks": [],
+            "text": ", "
+          },
+          {
+            "_key": "3148ebba-d89",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "MOUTH_CLOSE"
+          },
+          {
+            "_key": "5512dc7b-f88",
+            "_type": "span",
+            "marks": [],
+            "text": " and "
+          },
+          {
+            "_key": "d4533eba-83c",
+            "_type": "span",
+            "marks": ["code"],
+            "text": "EYEBROW_RAISE"
+          },
+          {
+            "_key": "b5e40175-776",
+            "_type": "span",
+            "marks": [],
+            "text": " thresholds work for most faces, but everyone's different. Log the values to the console and adjust for your face."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "4e5a660f-6b3",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "97f2e179-4b0",
+            "_type": "span",
+            "marks": [],
+            "text": "Landmark Reference"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "365f8171-836",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "f75e3a06-75d",
+            "_type": "span",
+            "marks": [],
+            "text": "Here are all the landmark indices used in this tutorial:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "da94953a-dd0",
+        "_type": "table",
+        "headers": ["Constant", "Index", "What it is"],
+        "rows": [
+          {
+            "_key": "15f47594-823",
+            "cells": ["FACE.iris.left", "468", "Left iris center"]
+          },
+          {
+            "_key": "a04c8760-fb9",
+            "cells": ["FACE.iris.right", "473", "Right iris center"]
+          },
+          {
+            "_key": "c2d26e60-0ce",
+            "cells": ["FACE.mouth.upperLip", "13", "Upper lip center"]
+          },
+          {
+            "_key": "cfc91cdf-0ce",
+            "cells": ["FACE.mouth.lowerLip", "14", "Lower lip center"]
+          },
+          {
+            "_key": "9e861cfe-4c6",
+            "cells": ["FACE.eyebrows.left", "52", "Left eyebrow peak"]
+          },
+          {
+            "_key": "75cbdd75-8d5",
+            "cells": ["FACE.eyebrows.right", "282", "Right eyebrow peak"]
+          },
+          {
+            "_key": "cc202ecd-25f",
+            "cells": ["FACE.forehead.top", "10", "Top of forehead"]
+          },
+          {
+            "_key": "09d03e8a-7af",
+            "cells": ["FACE.jaw.chin", "152", "Bottom of chin"]
+          },
+          {
+            "_key": "63ae6e34-f7e",
+            "cells": ["HAND.indexFingerTip", "8", "Index fingertip"]
+          }
+        ]
+      },
+      {
+        "_key": "d1df9cf7-3d9",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "740d727d-812",
+            "_type": "span",
+            "marks": [],
+            "text": "For the full 478-point face mesh map, see "
+          },
+          {
+            "_key": "3c279f11-a15",
+            "_type": "span",
+            "marks": ["16d9f176-fc9"],
+            "text": "MediaPipe Face Mesh: All 478 Landmark Points"
+          },
+          {
+            "_key": "92239766-a79",
+            "_type": "span",
+            "marks": [],
+            "text": "."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "16d9f176-fc9",
+            "_type": "link",
+            "href": "/blog/mediapipe-face-mesh-landmarks"
+          }
+        ],
+        "style": "normal"
+      }
+    ],
+    "description": null,
+    "excerpt": "Shoot laser beams from your eyes to your fingertips with MediaPipe face and hand tracking and Canvas 2D. One HTML file, no npm, step by step.",
+    "faq": [
+      {
+        "_key": "036f3af5-c85",
+        "answer": [
+          {
+            "_key": "61851ed1-355",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "92ae98e8-4db",
+                "_type": "span",
+                "marks": [],
+                "text": "Import both from the "
+              },
+              {
+                "_key": "ab35a1f9-693",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "@mediapipe/tasks-vision"
+              },
+              {
+                "_key": "7ec4a949-b46",
+                "_type": "span",
+                "marks": [],
+                "text": " package via the jsdelivr CDN. Call "
+              },
+              {
+                "_key": "9b4cfb03-a69",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "FilesetResolver.forVisionTasks()"
+              },
+              {
+                "_key": "4b25d565-30a",
+                "_type": "span",
+                "marks": [],
+                "text": " once to load the WASM runtime, then create both landmarkers from the same fileset. Set both to "
+              },
+              {
+                "_key": "eecfe4ea-74f",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "runningMode: \"VIDEO\""
+              },
+              {
+                "_key": "e0699a03-5ee",
+                "_type": "span",
+                "marks": [],
+                "text": " and "
+              },
+              {
+                "_key": "1678516a-d1a",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "delegate: \"GPU\""
+              },
+              {
+                "_key": "5a7b3076-e97",
+                "_type": "span",
+                "marks": [],
+                "text": ". In your animation loop, call "
+              },
+              {
+                "_key": "9aab7e3a-4f7",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "detectForVideo()"
+              },
+              {
+                "_key": "082fb8e7-478",
+                "_type": "span",
+                "marks": [],
+                "text": " on both landmarkers with the same video element and timestamp. Both models run on every frame and share the GPU context."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "question": "How do I load MediaPipe FaceLandmarker and HandLandmarker together in one HTML file?"
+      },
+      {
+        "_key": "be3e8eb4-373",
+        "answer": [
+          {
+            "_key": "3e9f42a9-25e",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "7142224a-526",
+                "_type": "span",
+                "marks": [],
+                "text": "The iris centers are landmarks 468 (left eye) and 473 (right eye). These are part of the optional iris refinement landmarks that MediaPipe's FaceLandmarker provides by default. For mouth detection, use landmarks 13 (upper lip center) and 14 (lower lip center). Normalize the lip distance by the full face height (landmark 10 at the forehead to landmark 152 at the chin) so the threshold works at any distance from the camera."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "question": "What face landmarks do I need for laser eye tracking?"
+      },
+      {
+        "_key": "07a20412-564",
+        "answer": [
+          {
+            "_key": "a271abbe-c03",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "0ea9738d-803",
+                "_type": "span",
+                "marks": [],
+                "text": "Draw three lines stacked on top of each other along the same path. Start with a thick line (28px) in semi-transparent red with a large "
+              },
+              {
+                "_key": "0def2557-3f5",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "shadowBlur"
+              },
+              {
+                "_key": "3959151f-66f",
+                "_type": "span",
+                "marks": [],
+                "text": " (35) for the outer glow. Then a medium line (12px) in orange with moderate blur. Finally a thin white line (3px) with no shadow for the hot core. The canvas "
+              },
+              {
+                "_key": "480ae400-a94",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "shadowBlur"
+              },
+              {
+                "_key": "34c0f20e-4d4",
+                "_type": "span",
+                "marks": [],
+                "text": " and "
+              },
+              {
+                "_key": "39d85cfc-221",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "shadowColor"
+              },
+              {
+                "_key": "f3539e59-140",
+                "_type": "span",
+                "marks": [],
+                "text": " properties create the bloom effect. This technique is fast because it only needs 3 draw calls per beam."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "question": "How do I draw glowing laser beams on a Canvas 2D context?"
+      },
+      {
+        "_key": "f672c234-029",
+        "answer": [
+          {
+            "_key": "f5c13cc3-bd2",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "d77a0e20-036",
+                "_type": "span",
+                "marks": [],
+                "text": "Use an array of particle objects with position, velocity, life, and size. Each frame, update positions, apply gravity (subtract from "
+              },
+              {
+                "_key": "7b227852-115",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "vy"
+              },
+              {
+                "_key": "76b7119f-148",
+                "_type": "span",
+                "marks": [],
+                "text": "), and reduce life. For fire colors, use HSL: start the hue at 60 (orange) and fade toward 15 (deep red) as the particle dies. Set "
+              },
+              {
+                "_key": "d4868024-836",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "globalCompositeOperation"
+              },
+              {
+                "_key": "3fccf0e5-f73",
+                "_type": "span",
+                "marks": [],
+                "text": " to "
+              },
+              {
+                "_key": "241ff134-9c8",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "\"lighter\""
+              },
+              {
+                "_key": "9a6b20ba-75d",
+                "_type": "span",
+                "marks": [],
+                "text": " before drawing so overlapping particles add brightness together (additive blending), making clustered areas glow hotter. Reset to "
+              },
+              {
+                "_key": "e1612125-b7a",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "\"source-over\""
+              },
+              {
+                "_key": "4ecb1293-c70",
+                "_type": "span",
+                "marks": [],
+                "text": " afterward."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "question": "How do I create fire particles with Canvas 2D?"
+      },
+      {
+        "_key": "d4cf4ec9-f43",
+        "answer": [
+          {
+            "_key": "a675c966-8a2",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "77576534-c1c",
+                "_type": "span",
+                "marks": [],
+                "text": "Measure the vertical distance between landmark 13 (upper lip center) and landmark 14 (lower lip center). Divide this by the face height (the distance from landmark 10 to landmark 152) to normalize the value. A ratio above approximately 0.035 indicates an open mouth. Normalizing by face height makes the detection work regardless of the user's distance from the camera. The "
+              },
+              {
+                "_key": "f247f643-89c",
+                "_type": "span",
+                "marks": ["code"],
+                "text": "mouthOpen()"
+              },
+              {
+                "_key": "a2e6723e-bf9",
+                "_type": "span",
+                "marks": [],
+                "text": " function used in this tutorial returns both a boolean and the raw value so you can fine-tune the threshold."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "question": "How do I detect if a mouth is open using MediaPipe face landmarks?"
+      },
+      {
+        "_key": "ca31db94-25f",
+        "answer": [
+          {
+            "_key": "e0889b86-bb5",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "661a0a64-b1e",
+                "_type": "span",
+                "marks": [],
+                "text": "Measure the vertical gap between each eyebrow peak and its corresponding iris center. Landmark 52 is the left eyebrow peak and 282 is the right. Compare these to the iris centers at 468 and 473. Divide by face height to normalize. An average gap above 0.11 indicates raised eyebrows. This value works for most faces but you can log it to the console and adjust the threshold to match your own expression range."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "question": "How do I detect raised eyebrows with MediaPipe?"
+      },
+      {
+        "_key": "9c6edd9b-a52",
+        "answer": [
+          {
+            "_key": "0c238cab-bbf",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "1cc8bc2d-f64",
+                "_type": "span",
+                "marks": [],
+                "text": "Yes. Laser Eyes is a weapon in Pug's Hunt, a webcam duck hunting game that runs in the browser. Open "
+              },
+              {
+                "_key": "5ede2fd8-401",
+                "_type": "span",
+                "marks": ["d7a08018-c38"],
+                "text": "pugshunt.com/play?weapon=laser"
+              },
+              {
+                "_key": "a2e5d30f-c63",
+                "_type": "span",
+                "marks": [],
+                "text": " to start with Laser Eyes selected. Aim with your hand, open your mouth to fire, and hold the beam on a duck until it roasts. It needs a webcam, so mouse and touch play use the classic weapon."
+              }
+            ],
+            "markDefs": [
+              {
+                "_key": "d7a08018-c38",
+                "_type": "link",
+                "href": "https://pugshunt.com/play?weapon=laser"
+              }
+            ],
+            "style": "normal"
+          }
+        ],
+        "question": "Can I play Laser Eyes in a game?"
+      }
+    ],
+    "imageURL": "https://cdn.sanity.io/images/c6ybobx3/production/a71237e7ba176de77f4b14bcba796dd2f9890d6c-1200x630.webp?w=1200&h=630&fit=crop&auto=format",
+    "links": [
+      {
+        "_key": "0acbb39a-e50",
+        "icon": "demo",
+        "link": "https://demos.sanderdesnaijer.com/demos/laser-eyes/",
+        "title": "Live demo"
+      },
+      {
+        "_key": "eaf042ae-e93",
+        "icon": "externalLink",
+        "link": "https://demos.sanderdesnaijer.com/demos/laser-eyes/laser-eyes-steps.html",
+        "title": "Step-by-step interactive tutorial"
+      },
+      {
+        "_key": "45eba9b8-253",
+        "icon": "github",
+        "link": "https://github.com/sanderdesnaijer/demos/tree/main/demos/laser-eyes",
+        "title": "Source code on GitHub"
+      },
+      {
+        "_key": "f774f99e-778",
+        "icon": "demo",
+        "link": "https://pugshunt.com/play?weapon=laser",
+        "title": "Play Laser Eyes in Pug's Hunt"
+      },
+      {
+        "_key": "4b2784c1-171",
+        "icon": "article",
+        "link": "/blog/mediapipe-hand-face-tracking",
+        "title": "MediaPipe Hand Tracking & Face Detection in JavaScript"
+      },
+      {
+        "_key": "29dad643-940",
+        "icon": "article",
+        "link": "/blog/mediapipe-face-mesh-landmarks",
+        "title": "MediaPipe Face Mesh: All 478 Landmark Points"
+      },
+      {
+        "_key": "ce1b5a0f-11f",
+        "icon": "article",
+        "link": "https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/web_js",
+        "title": "MediaPipe FaceLandmarker docs"
+      },
+      {
+        "_key": "8203dc1d-162",
+        "icon": "article",
+        "link": "https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/web_js",
+        "title": "MediaPipe HandLandmarker docs"
+      }
+    ],
+    "mainImage": {
+      "_type": "image",
+      "alt": "Laser Eyes demo, red laser beams from both eyes to two fingertips, drawing a heart shaped trail of fire",
+      "asset": {
+        "_ref": "image-a71237e7ba176de77f4b14bcba796dd2f9890d6c-1200x630-webp",
+        "_type": "reference"
+      }
+    },
+    "mediumUrl": null,
+    "publishedAt": "2026-12-04T09:20:00.223Z",
+    "seoTitleBase": null,
+    "slug": {
+      "_type": "slug",
+      "current": "laser-eyes-javascript-mediapipe"
+    },
+    "tags": [
+      {
+        "_id": "25efe796-f5f2-462b-8754-55815a7f9440",
+        "label": "MediaPipe"
+      },
+      {
+        "_id": "73890da9-5eb9-43ef-b2a6-5d04579c1309",
+        "label": "Javascript"
+      },
+      {
+        "_id": "02a88284-ab90-44a5-a858-abfb625f1fd5",
+        "label": "Computer vision"
+      },
+      {
+        "_id": "be24be94-24bf-4ff6-8753-4c957195f831",
+        "label": "hand tracking"
+      },
+      {
+        "_id": "dc090de6-5ab5-408e-ba86-fda6d1036cc1",
+        "label": "face mesh"
+      },
+      {
+        "_id": "40d6d5d3-a8b9-45d8-9b34-abe84c41ab15",
+        "label": "Canvas"
+      },
+      {
+        "_id": "68a3161b-e6a1-4e5c-8774-7c5d54ada0ad",
+        "label": "Webcam"
+      }
+    ],
+    "title": "Laser Eyes with JavaScript and MediaPipe"
+  },
+  {
     "_createdAt": "2026-11-15T11:36:31Z",
     "_id": "z2VyvXd5YFZ9gwC9IzxFF3",
     "_updatedAt": "2026-11-15T12:39:33Z",

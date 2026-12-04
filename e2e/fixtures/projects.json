@@ -8817,42 +8817,56 @@
   {
     "_createdAt": "2026-03-06T08:49:08Z",
     "_id": "44c4ff5d-ab49-4b70-a975-a0d1fc12c979",
-    "_updatedAt": "2026-05-10T10:03:48Z",
+    "_updatedAt": "2026-12-02T14:59:51Z",
     "body": [
       {
-        "_key": "009abd12babc",
+        "_key": "7bc5e2ba-97b",
         "_type": "block",
         "children": [
           {
-            "_key": "1b7db9793d3d",
+            "_key": "0670eb81-b76",
             "_type": "span",
-            "marks": ["strong"],
-            "text": "Pug’s Hunt is a browser game inspired by the classic NES Duck Hunt, controlled entirely through your webcam using hand tracking and facial gestures. Players aim by pointing their finger and shoot by opening their mouth, recreating the physical feel of the original light gun experience directly in the browser."
+            "marks": [],
+            "text": "Pug's Hunt is a browser game inspired by the classic NES Duck Hunt, played with nothing but your webcam. You aim by pointing your finger and shoot by opening your mouth, which brings back the physical feel of the old light gun without any extra hardware."
           }
         ],
         "markDefs": [],
         "style": "normal"
       },
       {
-        "_key": "8f4430c14d07",
+        "_key": "45b89c5c-b67",
         "_type": "block",
         "children": [
           {
-            "_key": "5ebcba8a4d49",
+            "_key": "9455b7b4-4b1",
             "_type": "span",
             "marks": [],
-            "text": "Play the game:\n"
+            "text": "Since December 2026 the game is in Season 1, its biggest update so far: a second weapon called Laser Eyes, fresh and fairer leaderboards, and much better play on phones."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "19b352ca-91d",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "98a8ce71-6b7",
+            "_type": "span",
+            "marks": [],
+            "text": "Play the game: "
           },
           {
-            "_key": "a5ebd544ada7",
+            "_key": "7feb6162-ba5",
             "_type": "span",
-            "marks": ["ba64faf14a0d"],
-            "text": "https://pugshunt.com"
+            "marks": ["899cf8f5-38c"],
+            "text": "pugshunt.com"
           }
         ],
         "markDefs": [
           {
-            "_key": "ba64faf14a0d",
+            "_key": "899cf8f5-38c",
             "_type": "link",
             "href": "https://pugshunt.com"
           }
@@ -8865,11 +8879,339 @@
         "url": "https://youtu.be/bQ-VZe6e_cY"
       },
       {
-        "_key": "8a68e9214583",
+        "_key": "31a2055a-69e",
         "_type": "block",
         "children": [
           {
-            "_key": "c8214bd29c2f",
+            "_key": "f3fd3713-174",
+            "_type": "span",
+            "marks": [],
+            "text": "What's New in Season 1"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "bed51250-905",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "f06dab4b-591",
+            "_type": "span",
+            "marks": [],
+            "text": "Season 1 started with a clean slate on the leaderboards and a list of changes that came from watching people play:"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "be70f881-c39",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "69cf434f-097",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "Laser Eyes"
+          },
+          {
+            "_key": "c9badb55-3c2",
+            "_type": "span",
+            "marks": [],
+            "text": ", a new weapon that fires a beam from the pug's eyes when you open your mouth"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "d2d4f41a-271",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "b155752f-ae4",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "Fresh leaderboards per season"
+          },
+          {
+            "_key": "9b0ecab6-8ab",
+            "_type": "span",
+            "marks": [],
+            "text": ", with your scores from before Season 1 kept under \"Before Season 1\""
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "5233cd76-368",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "811cd4f3-e11",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "Fairer boards"
+          },
+          {
+            "_key": "0e1af077-051",
+            "_type": "span",
+            "marks": [],
+            "text": ": every game mode, weapon and input (webcam or mouse and touch) has its own leaderboard"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "a3ac5c5d-3c6",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "be50417d-c82",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "Checked scores"
+          },
+          {
+            "_key": "bca37324-5e8",
+            "_type": "span",
+            "marks": [],
+            "text": ": ranked games are replayed on the server before they go on the board"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "4a7846aa-79e",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "32566589-793",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "More reliable mouth shooting"
+          },
+          {
+            "_key": "030e833d-0db",
+            "_type": "span",
+            "marks": [],
+            "text": ", with fewer accidental shots from talking, plus an optional calibration step"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "77a952ad-ed1",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "1e390f9e-efc",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "A short practice"
+          },
+          {
+            "_key": "ef9c727a-757",
+            "_type": "span",
+            "marks": [],
+            "text": " before your first game, including the Laser Eyes controls"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "e7fef23b-0f5",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "ec5628c5-7ed",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "Phones"
+          },
+          {
+            "_key": "818ff80c-5d8",
+            "_type": "span",
+            "marks": [],
+            "text": ": play on iPhone straight from the browser, landscape layouts, and Tap to Play"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "7f13d14f-f43",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "d740cf7c-f6b",
+            "_type": "span",
+            "marks": ["strong"],
+            "text": "Privacy"
+          },
+          {
+            "_key": "7abdb7f4-919",
+            "_type": "span",
+            "marks": [],
+            "text": ": analytics only after you agree, and webcam images never leave your device"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "acff58ff-8f8",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "5789bccc-2a1",
+            "_type": "span",
+            "marks": [],
+            "text": "Laser Eyes"
+          }
+        ],
+        "markDefs": [],
+        "style": "h2"
+      },
+      {
+        "_key": "3e05cf99-edc",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "2d6409d7-3ee",
+            "_type": "span",
+            "marks": [],
+            "text": "Laser Eyes started as a separate "
+          },
+          {
+            "_key": "691d2145-d28",
+            "_type": "span",
+            "marks": ["94803597-022"],
+            "text": "laser eyes demo"
+          },
+          {
+            "_key": "674cff92-ad6",
+            "_type": "span",
+            "marks": [],
+            "text": " where you shoot beams from your eyes to your fingertips. It was too much fun to leave as a demo, so it became a weapon."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "94803597-022",
+            "_type": "link",
+            "href": "https://demos.sanderdesnaijer.com/demos/laser-eyes/"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "5e15015e-1fc",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "0a2136f4-f62",
+            "_type": "span",
+            "marks": [],
+            "text": "You aim with your hand as usual. Open your mouth and a beam fires from the pug's eyes to where you're pointing. Hold it on a duck until it roasts. A heat meter in the panel shows HEAT, FIRING and COOLING, so you can see how close a duck is, and the pug glows while the laser is on."
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "986a3db3-562",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "d51330a6-943",
+            "_type": "span",
+            "marks": [],
+            "text": "Laser Eyes has its own leaderboards, so laser scores never mix with the classic weapon. It needs a webcam: mouse and touch play always use the classic weapon. You can share it directly too, "
+          },
+          {
+            "_key": "fca345e4-bca",
+            "_type": "span",
+            "marks": ["98415e4d-483"],
+            "text": "pugshunt.com/play?weapon=laser"
+          },
+          {
+            "_key": "6b69e721-bad",
+            "_type": "span",
+            "marks": [],
+            "text": " opens the game with Laser Eyes selected."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "98415e4d-483",
+            "_type": "link",
+            "href": "https://pugshunt.com/play?weapon=laser"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "4e8fe7b9-ed6",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "0619ea69-c95",
+            "_type": "span",
+            "marks": [],
+            "text": "Want to build the effect yourself? The "
+          },
+          {
+            "_key": "0bf06fae-c07",
+            "_type": "span",
+            "marks": ["5ee3441b-2c6"],
+            "text": "step-by-step laser eyes tutorial"
+          },
+          {
+            "_key": "d8f2d561-f62",
+            "_type": "span",
+            "marks": [],
+            "text": " walks through it in plain JavaScript with MediaPipe."
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "5ee3441b-2c6",
+            "_type": "link",
+            "href": "https://demos.sanderdesnaijer.com/demos/laser-eyes/laser-eyes-steps.html"
+          }
+        ],
+        "style": "normal"
+      },
+      {
+        "_key": "826cadc2-fc4",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "548b83af-76d",
             "_type": "span",
             "marks": [],
             "text": "Concept"
@@ -8879,11 +9221,11 @@
         "style": "h2"
       },
       {
-        "_key": "e4cfe1b8f191",
+        "_key": "306d7e92-b91",
         "_type": "block",
         "children": [
           {
-            "_key": "cdb79c41c513",
+            "_key": "581bebd6-a34",
             "_type": "span",
             "marks": [],
             "text": "The original NES Duck Hunt relied on a physical light gun aimed at a CRT screen. For this project I wanted to recreate that physical interaction using only a webcam and modern browser APIs."
@@ -8893,25 +9235,25 @@
         "style": "normal"
       },
       {
-        "_key": "55b9fc831f05",
+        "_key": "c21f62f5-36e",
         "_type": "block",
         "children": [
           {
-            "_key": "251c4cd94a80",
+            "_key": "224abd46-5ef",
             "_type": "span",
             "marks": [],
-            "text": "Instead of tracking a controller, the game tracks the player’s hand position and facial gestures in real time. This allows the browser to translate natural movements into gameplay actions."
+            "text": "Instead of tracking a controller, the game tracks your hand and face in real time and turns natural movements into gameplay."
           }
         ],
         "markDefs": [],
         "style": "normal"
       },
       {
-        "_key": "f6063afbf84b",
+        "_key": "e745e085-7dc",
         "_type": "block",
         "children": [
           {
-            "_key": "6652860f35ae",
+            "_key": "35ca7e66-3ed",
             "_type": "span",
             "marks": [],
             "text": "Controls:"
@@ -8921,11 +9263,11 @@
         "style": "normal"
       },
       {
-        "_key": "08c0001552d1",
+        "_key": "9b3f22db-8da",
         "_type": "block",
         "children": [
           {
-            "_key": "9ca67f4ed8d2",
+            "_key": "d37bffa8-5e3",
             "_type": "span",
             "marks": [],
             "text": "Point with your index finger to aim"
@@ -8937,11 +9279,11 @@
         "style": "normal"
       },
       {
-        "_key": "f8e774147a10",
+        "_key": "7b7bbc03-3bb",
         "_type": "block",
         "children": [
           {
-            "_key": "add330296383",
+            "_key": "bfa21767-0ab",
             "_type": "span",
             "marks": [],
             "text": "Open your mouth to shoot"
@@ -8953,20 +9295,14 @@
         "style": "normal"
       },
       {
-        "_key": "6a5b4082ff68",
+        "_key": "5627bbe0-4d0",
         "_type": "block",
         "children": [
           {
-            "_key": "cf7fe2a8e6bf",
-            "_type": "span",
-            "marks": ["strong"],
-            "text": "Dual mode"
-          },
-          {
-            "_key": "c513b4220e61",
+            "_key": "a67ae1a9-7d7",
             "_type": "span",
             "marks": [],
-            "text": " where two hands can control two guns"
+            "text": "Point with two hands to control two guns at once"
           }
         ],
         "level": 1,
@@ -8975,25 +9311,25 @@
         "style": "normal"
       },
       {
-        "_key": "66bead224bd0",
+        "_key": "28e3be8c-6db",
         "_type": "block",
         "children": [
           {
-            "_key": "890d5553285a",
+            "_key": "05533cef-9e9",
             "_type": "span",
             "marks": [],
-            "text": "Because the input is camera-based, the interaction feels surprisingly close to the arcade experience."
+            "text": "There are three game modes: Game A with one duck per hunt, Game B with two ducks, and an unlimited ammo mode with five."
           }
         ],
         "markDefs": [],
         "style": "normal"
       },
       {
-        "_key": "f52bd4e5c6ec",
+        "_key": "57af0af6-6bb",
         "_type": "block",
         "children": [
           {
-            "_key": "26096dd47a9e",
+            "_key": "a5ea94f3-eb6",
             "_type": "span",
             "marks": [],
             "text": "Technical Highlights"
@@ -9003,44 +9339,28 @@
         "style": "h2"
       },
       {
-        "_key": "171f0c12c889",
+        "_key": "d0227236-8d5",
         "_type": "block",
         "children": [
           {
-            "_key": "4e94f83e1d30",
+            "_key": "3e27e1fa-452",
             "_type": "span",
             "marks": [],
-            "text": "Pug’s Hunt runs entirely in the browser and combines several real-time systems:"
+            "text": "Pug's Hunt runs entirely in the browser. Every frame, it reads the webcam, finds your fingertip and your mouth, and updates the game."
           }
         ],
         "markDefs": [],
         "style": "normal"
       },
       {
-        "_key": "546de229eaba",
+        "_key": "5a5509eb-563",
         "_type": "block",
         "children": [
           {
-            "_key": "1449879a4e6d",
+            "_key": "bca42a92-f11",
             "_type": "span",
             "marks": [],
-            "text": "Webcam video processing"
-          }
-        ],
-        "level": 1,
-        "listItem": "bullet",
-        "markDefs": [],
-        "style": "normal"
-      },
-      {
-        "_key": "2b5988398318",
-        "_type": "block",
-        "children": [
-          {
-            "_key": "8d077f43c077",
-            "_type": "span",
-            "marks": [],
-            "text": "Hand tracking for aiming"
+            "text": "MediaPipe Hand Landmarker for aiming, using the graphics card when it can"
           }
         ],
         "level": 1,
@@ -9049,14 +9369,14 @@
         "style": "normal"
       },
       {
-        "_key": "18f7b81047f2",
+        "_key": "e0e51ad9-298",
         "_type": "block",
         "children": [
           {
-            "_key": "c10603b9934d",
+            "_key": "0bd91f92-ed4",
             "_type": "span",
             "marks": [],
-            "text": "Face detection for shooting gestures"
+            "text": "MediaPipe Face Landmarker for the mouth trigger and the Laser Eyes eyebrow glow"
           }
         ],
         "level": 1,
@@ -9065,14 +9385,14 @@
         "style": "normal"
       },
       {
-        "_key": "4170f1ede9d1",
+        "_key": "32bf8dd5-29f",
         "_type": "block",
         "children": [
           {
-            "_key": "e450477961e1",
+            "_key": "df88c3f9-5e8",
             "_type": "span",
             "marks": [],
-            "text": "Game logic and rendering running in sync with camera input"
+            "text": "Game logic kept in sync with the camera input, so a shot lands where you point"
           }
         ],
         "level": 1,
@@ -9081,39 +9401,41 @@
         "style": "normal"
       },
       {
-        "_key": "4879641ea756",
+        "_key": "b91749aa-2b1",
         "_type": "block",
         "children": [
           {
-            "_key": "3808095cb3fd",
+            "_key": "d1bd64fd-91f",
             "_type": "span",
             "marks": [],
-            "text": "The challenge was keeping the interaction responsive while running computer vision models in the browser."
+            "text": "Server-side replay of ranked games, so a score on the leaderboard is a score that was really played"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "7ea1313a-8ac",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "a7607f88-879",
+            "_type": "span",
+            "marks": [],
+            "text": "The hardest part was never the tracking itself, it was making it feel reliable. A mouth trigger that fires when you talk, or a hand that is lost for a frame, makes a game feel broken. Most of the work in Season 1 went into that."
           }
         ],
         "markDefs": [],
         "style": "normal"
       },
       {
-        "_key": "1a8ff78fc995",
+        "_key": "9b85de1b-a1d",
         "_type": "block",
         "children": [
           {
-            "_key": "c029dc516dd7",
-            "_type": "span",
-            "marks": [],
-            "text": "Latency and gesture stability were key factors to make the gameplay feel natural rather than gimmicky."
-          }
-        ],
-        "markDefs": [],
-        "style": "normal"
-      },
-      {
-        "_key": "9e7c87cadda7",
-        "_type": "block",
-        "children": [
-          {
-            "_key": "1ddf15c0e677",
+            "_key": "9ec84bd0-829",
             "_type": "span",
             "marks": [],
             "text": "Technology Stack"
@@ -9123,48 +9445,14 @@
         "style": "h2"
       },
       {
-        "_key": "4abd92c9eb15",
+        "_key": "af777142-ecd",
         "_type": "block",
         "children": [
           {
-            "_key": "b2dcc615478e",
+            "_key": "aa561812-71a",
             "_type": "span",
             "marks": [],
-            "text": "The project combines modern web technologies with real-time input processing."
-          }
-        ],
-        "markDefs": [],
-        "style": "normal"
-      },
-      {
-        "_key": "be2ce0b252d6",
-        "_type": "block",
-        "children": [
-          {
-            "_key": "61b5b087c47f",
-            "_type": "span",
-            "marks": [],
-            "text": "Main technologies used:"
-          }
-        ],
-        "markDefs": [],
-        "style": "normal"
-      },
-      {
-        "_key": "219d23f4dd51",
-        "_type": "block",
-        "children": [
-          {
-            "_key": "122028cad7f0",
-            "_type": "span",
-            "marks": ["strong"],
-            "text": "Next.js"
-          },
-          {
-            "_key": "e661bd84e8e2",
-            "_type": "span",
-            "marks": [],
-            "text": " for the application framework"
+            "text": "Next.js for the application"
           }
         ],
         "level": 1,
@@ -9173,20 +9461,14 @@
         "style": "normal"
       },
       {
-        "_key": "07cf96ab4bb5",
+        "_key": "4a655b09-26c",
         "_type": "block",
         "children": [
           {
-            "_key": "aca58d90ed8c",
-            "_type": "span",
-            "marks": ["strong"],
-            "text": "Webcam API (getUserMedia)"
-          },
-          {
-            "_key": "f2c220e70de9",
+            "_key": "ecfc8cb3-af7",
             "_type": "span",
             "marks": [],
-            "text": " for camera access"
+            "text": "MediaPipe Hand Landmarker and Face Landmarker for tracking"
           }
         ],
         "level": 1,
@@ -9195,20 +9477,14 @@
         "style": "normal"
       },
       {
-        "_key": "f582ce210bcd",
+        "_key": "d2fdd46a-6af",
         "_type": "block",
         "children": [
           {
-            "_key": "d11a2d0103f4",
-            "_type": "span",
-            "marks": ["strong"],
-            "text": "Hand tracking models (MediaPipe style)"
-          },
-          {
-            "_key": "cb04f354ffdf",
+            "_key": "e2465468-f1b",
             "_type": "span",
             "marks": [],
-            "text": " for gesture recognition"
+            "text": "The webcam API (getUserMedia) for camera access"
           }
         ],
         "level": 1,
@@ -9217,20 +9493,14 @@
         "style": "normal"
       },
       {
-        "_key": "06cf60be7637",
+        "_key": "5746c66f-7a1",
         "_type": "block",
         "children": [
           {
-            "_key": "f632923e8c35",
-            "_type": "span",
-            "marks": ["strong"],
-            "text": "HTML Canvas"
-          },
-          {
-            "_key": "cdc8c24af902",
+            "_key": "e3b7e029-504",
             "_type": "span",
             "marks": [],
-            "text": " for rendering the game scene"
+            "text": "DOM sprites for the game scene"
           }
         ],
         "level": 1,
@@ -9239,20 +9509,14 @@
         "style": "normal"
       },
       {
-        "_key": "213cd005588d",
+        "_key": "e188b824-407",
         "_type": "block",
         "children": [
           {
-            "_key": "919873c793c0",
-            "_type": "span",
-            "marks": ["strong"],
-            "text": "Tailwind CSS"
-          },
-          {
-            "_key": "1cb9b7a9ab52",
+            "_key": "266ef76b-fbc",
             "_type": "span",
             "marks": [],
-            "text": " for UI styling"
+            "text": "Supabase for the leaderboards"
           }
         ],
         "level": 1,
@@ -9261,25 +9525,27 @@
         "style": "normal"
       },
       {
-        "_key": "1af1e1025312",
+        "_key": "8e7d81c8-6e7",
         "_type": "block",
         "children": [
           {
-            "_key": "ef367e93fb0d",
+            "_key": "7439b3cd-58d",
             "_type": "span",
             "marks": [],
-            "text": "The entire game runs client-side in the browser without plugins or downloads."
+            "text": "Tailwind CSS and TypeScript"
           }
         ],
+        "level": 1,
+        "listItem": "bullet",
         "markDefs": [],
         "style": "normal"
       },
       {
-        "_key": "0d1f0be8e8c9",
+        "_key": "6311c6ef-81e",
         "_type": "block",
         "children": [
           {
-            "_key": "641de5e859b3",
+            "_key": "b1e9357d-c87",
             "_type": "span",
             "marks": [],
             "text": "Features"
@@ -9289,34 +9555,14 @@
         "style": "h2"
       },
       {
-        "_key": "195ac26d8b7a",
+        "_key": "5983e0d3-8a9",
         "_type": "block",
         "children": [
           {
-            "_key": "90d7ea2c8125",
+            "_key": "a95d5944-7ce",
             "_type": "span",
             "marks": [],
-            "text": "Compared to the original Duck Hunt, several additional mechanics were added:"
-          }
-        ],
-        "markDefs": [],
-        "style": "normal"
-      },
-      {
-        "_key": "0ba4e08991af",
-        "_type": "block",
-        "children": [
-          {
-            "_key": "68e14c0cb5ba",
-            "_type": "span",
-            "marks": ["strong"],
-            "text": "Dual Mode"
-          },
-          {
-            "_key": "ea1fa8120f52",
-            "_type": "span",
-            "marks": [],
-            "text": " where two hands control two guns"
+            "text": "Webcam play with finger aiming and mouth shooting"
           }
         ],
         "level": 1,
@@ -9325,20 +9571,14 @@
         "style": "normal"
       },
       {
-        "_key": "74e178c199b9",
+        "_key": "500dba4d-03f",
         "_type": "block",
         "children": [
           {
-            "_key": "9c26133e1e51",
-            "_type": "span",
-            "marks": ["strong"],
-            "text": "Two-player mode"
-          },
-          {
-            "_key": "643ae4803e08",
+            "_key": "9ff115cf-384",
             "_type": "span",
             "marks": [],
-            "text": " on a single webcam"
+            "text": "Two guns at once with two hands"
           }
         ],
         "level": 1,
@@ -9347,20 +9587,14 @@
         "style": "normal"
       },
       {
-        "_key": "b6931e8c1094",
+        "_key": "94a8ee3c-1c6",
         "_type": "block",
         "children": [
           {
-            "_key": "5d37228e2de2",
-            "_type": "span",
-            "marks": ["strong"],
-            "text": "Mobile support"
-          },
-          {
-            "_key": "9025749c7c3a",
+            "_key": "3a5fd2c6-483",
             "_type": "span",
             "marks": [],
-            "text": " so the game can run on phones"
+            "text": "Two weapons: Classic and Laser Eyes"
           }
         ],
         "level": 1,
@@ -9369,57 +9603,105 @@
         "style": "normal"
       },
       {
-        "_key": "c147619ec763",
+        "_key": "ed77f5ef-97d",
         "_type": "block",
         "children": [
           {
-            "_key": "0ce694bd7a6f",
-            "_type": "span",
-            "marks": ["strong"],
-            "text": "High score tracking"
-          }
-        ],
-        "level": 1,
-        "listItem": "bullet",
-        "markDefs": [],
-        "style": "normal"
-      },
-      {
-        "_key": "4150c343eae1",
-        "_type": "block",
-        "children": [
-          {
-            "_key": "8bc602301f94",
-            "_type": "span",
-            "marks": ["strong"],
-            "text": "Retro pixel UI"
-          }
-        ],
-        "level": 1,
-        "listItem": "bullet",
-        "markDefs": [],
-        "style": "normal"
-      },
-      {
-        "_key": "b755811e7245",
-        "_type": "block",
-        "children": [
-          {
-            "_key": "20b2376f1ee3",
+            "_key": "2d28a893-a03",
             "_type": "span",
             "marks": [],
-            "text": "The dog character is inspired by my own pug, and some of the sounds used in the game come from recordings of my dog Rambo."
+            "text": "Three game modes"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "8ceacb78-2d5",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "4958d612-f80",
+            "_type": "span",
+            "marks": [],
+            "text": "Seasonal leaderboards per mode, weapon and input"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "587d0365-00e",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "441e97d1-aa4",
+            "_type": "span",
+            "marks": [],
+            "text": "Personal bests saved on your device"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "70e77501-930",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "77cdd3b9-ca0",
+            "_type": "span",
+            "marks": [],
+            "text": "Mouse and touch play when you don't have a webcam"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "6f4f42c6-7a2",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "327707e7-d1d",
+            "_type": "span",
+            "marks": [],
+            "text": "Retro pixel art"
+          }
+        ],
+        "level": 1,
+        "listItem": "bullet",
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "aa6f60ef-c3c",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "7424bbe7-c1f",
+            "_type": "span",
+            "marks": [],
+            "text": "The dog in the game is inspired by my own pug, and some of the sounds come from recordings of my dog Rambo."
           }
         ],
         "markDefs": [],
         "style": "normal"
       },
       {
-        "_key": "a9dafb603802",
+        "_key": "860b7d87-4d3",
         "_type": "block",
         "children": [
           {
-            "_key": "097b8418ab9f",
+            "_key": "44309f38-49b",
             "_type": "span",
             "marks": [],
             "text": "Why I Built This"
@@ -9429,11 +9711,11 @@
         "style": "h2"
       },
       {
-        "_key": "369c17526cab",
+        "_key": "303641ef-829",
         "_type": "block",
         "children": [
           {
-            "_key": "a07557a8dedf",
+            "_key": "9e42010d-681",
             "_type": "span",
             "marks": [],
             "text": "This project started as a weekend experiment to see if it was possible to recreate the feel of the NES Zapper using only a webcam and browser-based computer vision."
@@ -9443,76 +9725,14 @@
         "style": "normal"
       },
       {
-        "_key": "3a6ca9b52fac",
+        "_key": "45a9d592-f56",
         "_type": "block",
         "children": [
           {
-            "_key": "56e18a5db691",
+            "_key": "a72c81b7-f15",
             "_type": "span",
             "marks": [],
-            "text": "It quickly turned into a small but complete browser game that combines:"
-          }
-        ],
-        "markDefs": [],
-        "style": "normal"
-      },
-      {
-        "_key": "995ba1902b37",
-        "_type": "block",
-        "children": [
-          {
-            "_key": "474249ecf332",
-            "_type": "span",
-            "marks": [],
-            "text": "computer vision"
-          }
-        ],
-        "level": 1,
-        "listItem": "bullet",
-        "markDefs": [],
-        "style": "normal"
-      },
-      {
-        "_key": "6ae95da89e9a",
-        "_type": "block",
-        "children": [
-          {
-            "_key": "d6481735912d",
-            "_type": "span",
-            "marks": [],
-            "text": "real-time gesture detection"
-          }
-        ],
-        "level": 1,
-        "listItem": "bullet",
-        "markDefs": [],
-        "style": "normal"
-      },
-      {
-        "_key": "622fc71ea38c",
-        "_type": "block",
-        "children": [
-          {
-            "_key": "8daf93276ca8",
-            "_type": "span",
-            "marks": [],
-            "text": "classic arcade gameplay"
-          }
-        ],
-        "level": 1,
-        "listItem": "bullet",
-        "markDefs": [],
-        "style": "normal"
-      },
-      {
-        "_key": "e770d4b079de",
-        "_type": "block",
-        "children": [
-          {
-            "_key": "51153774a2bf",
-            "_type": "span",
-            "marks": [],
-            "text": "The result is a playful demonstration of how modern browsers can combine physical interaction and games without additional hardware."
+            "text": "It turned into a complete browser game, and with Season 1 into one with real leaderboards and a second weapon. It's still a playful demonstration of how far a browser can go with physical interaction and no extra hardware."
           }
         ],
         "markDefs": [],
@@ -9522,8 +9742,171 @@
     "companyLogo": null,
     "companyName": null,
     "description": null,
-    "excerpt": "A webcam-controlled browser game inspired by Duck Hunt. Point your hand to aim, make a finger gun to shoot. Built with MediaPipe hand tracking and Next.js.",
-    "faq": null,
+    "excerpt": "A webcam duck hunting game in your browser. Point your finger to aim, open your mouth to shoot. Season 1 adds Laser Eyes and fresh, fairer leaderboards.",
+    "faq": [
+      {
+        "_key": "7d50d951-790",
+        "_type": "object",
+        "answer": [
+          {
+            "_key": "d200bbfc-bd0",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "81516dec-7d0",
+                "_type": "span",
+                "marks": [],
+                "text": "Open "
+              },
+              {
+                "_key": "01104acf-1c1",
+                "_type": "span",
+                "marks": ["ac84a6bc-be9"],
+                "text": "pugshunt.com"
+              },
+              {
+                "_key": "269f6643-271",
+                "_type": "span",
+                "marks": [],
+                "text": " and allow the camera. Point your index finger at the screen to aim and open your mouth to shoot. With two hands up you control two guns. You can also play with a mouse or by tapping on a phone."
+              }
+            ],
+            "markDefs": [
+              {
+                "_key": "ac84a6bc-be9",
+                "_type": "link",
+                "href": "https://pugshunt.com"
+              }
+            ],
+            "style": "normal"
+          }
+        ],
+        "question": "How do you play Pug's Hunt?"
+      },
+      {
+        "_key": "4a21728f-ac9",
+        "_type": "object",
+        "answer": [
+          {
+            "_key": "584fa552-b4b",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "ae38a319-e02",
+                "_type": "span",
+                "marks": [],
+                "text": "Laser Eyes is the second weapon, added in Season 1. Open your mouth to fire a beam from the pug's eyes and hold it on a duck to roast it. A heat meter shows how close the duck is. It needs a webcam and has its own leaderboards. The link "
+              },
+              {
+                "_key": "3cfea9e8-f10",
+                "_type": "span",
+                "marks": ["71866d99-87f"],
+                "text": "pugshunt.com/play?weapon=laser"
+              },
+              {
+                "_key": "f5f23558-5ff",
+                "_type": "span",
+                "marks": [],
+                "text": " opens the game with Laser Eyes selected."
+              }
+            ],
+            "markDefs": [
+              {
+                "_key": "71866d99-87f",
+                "_type": "link",
+                "href": "https://pugshunt.com/play?weapon=laser"
+              }
+            ],
+            "style": "normal"
+          }
+        ],
+        "question": "What is Laser Eyes in Pug's Hunt?"
+      },
+      {
+        "_key": "0501e50d-080",
+        "_type": "object",
+        "answer": [
+          {
+            "_key": "e6da91c6-77c",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "922f9c82-2b8",
+                "_type": "span",
+                "marks": [],
+                "text": "No. All hand and face tracking runs in your browser, and webcam images never leave your device."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "question": "Does Pug's Hunt send my webcam video anywhere?"
+      },
+      {
+        "_key": "14d59560-72a",
+        "_type": "object",
+        "answer": [
+          {
+            "_key": "1ceb9f4a-16e",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "10f6eadd-03c",
+                "_type": "span",
+                "marks": [],
+                "text": "Yes. You can play with a mouse, or by tapping on a phone or tablet. Mouse and touch play use the classic weapon and have their own leaderboards, so you're only ranked against people who played the same way."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "question": "Can I play Pug's Hunt without a webcam?"
+      },
+      {
+        "_key": "e6e7c0ad-124",
+        "_type": "object",
+        "answer": [
+          {
+            "_key": "a5b4fdbc-b9d",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "23ef8276-55b",
+                "_type": "span",
+                "marks": [],
+                "text": "They are kept. Season 1 started with fresh leaderboards, and every score from before it is listed under \"Before Season 1\" on the leaderboard."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "question": "What happened to my old Pug's Hunt scores?"
+      },
+      {
+        "_key": "9a5745d0-18b",
+        "_type": "object",
+        "answer": [
+          {
+            "_key": "1869503d-d2d",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "499d4aad-370",
+                "_type": "span",
+                "marks": [],
+                "text": "Yes. On iPhone you can play straight from the browser, without adding it to your home screen. Phones get a landscape layout and Tap to Play, and the camera works on phones too."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "question": "Does Pug's Hunt work on phones?"
+      }
+    ],
     "imageAlt": "Pug's Hunt browser game using webcam hand tracking to aim and shoot ducks",
     "imageURL": "https://cdn.sanity.io/images/c6ybobx3/production/1147bb297627ea6515a52412be1edd552c2e14ef-1200x630.png",
     "jsonLdApplicationCategory": "Game",
@@ -9535,16 +9918,34 @@
     "jsonLdType": ["SoftwareApplication"],
     "links": [
       {
-        "_key": "ed39620e9a48",
+        "_key": "0bb4403f-98b",
         "icon": "demo",
         "link": "https://pugshunt.com/",
-        "title": "Play Pug's Hunt "
+        "title": "Play Pug's Hunt"
       },
       {
-        "_key": "24b702181abd",
+        "_key": "49f9d7e5-095",
+        "icon": "demo",
+        "link": "https://pugshunt.com/play?weapon=laser",
+        "title": "Play with Laser Eyes"
+      },
+      {
+        "_key": "a021ecf6-828",
+        "icon": "externalLink",
+        "link": "https://demos.sanderdesnaijer.com/demos/laser-eyes/",
+        "title": "Laser eyes demo"
+      },
+      {
+        "_key": "bc3ffb50-aed",
+        "icon": "article",
+        "link": "/blog/mediapipe-hand-face-tracking",
+        "title": "MediaPipe Hand Tracking & Face Detection in JavaScript"
+      },
+      {
+        "_key": "c61c3b4d-aaa",
         "icon": "article",
         "link": "/blog/mediapipe-face-mesh-landmarks",
-        "title": "Also check out: MediaPipe Face Mesh Landmark Index: Visual Guide to All 478 Points"
+        "title": "MediaPipe Face Landmarker: All 478 Face Mesh Landmarks"
       }
     ],
     "mainImage": {
