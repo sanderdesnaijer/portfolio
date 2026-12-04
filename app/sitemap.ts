@@ -6,6 +6,16 @@ import envConfig from "@/envConfig";
 import { BlogSanity } from "@/sanity/types/blogType";
 import { toTagSlug } from "./utils/utils";
 
+/**
+ * Makes the sitemap an ISR route instead of a static file. Without a
+ * revalidate value Vercel serves sitemap.xml as a static asset that only
+ * changes on a deploy, so the revalidatePath("/sitemap.xml") call in the
+ * Sanity webhook has nothing to refresh and newly published pages stay
+ * missing. The 24 hours is only a backstop, the webhook refreshes it on
+ * publish. Same setup as feed.xml.
+ */
+export const revalidate = 86400; // 24 hours
+
 const formatDate = (date: string) =>
   new Date(date).toISOString().replace(".000", "");
 
