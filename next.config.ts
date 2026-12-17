@@ -78,13 +78,16 @@ const nextConfig: NextConfig = {
       }));
   },
   images: {
+    // Resize on Sanity's CDN instead of Vercel Image Optimization, which
+    // bills transformations and cache reads/writes on the Hobby plan.
+    loader: "custom",
+    loaderFile: "./sanity/lib/imageLoader.ts",
     remotePatterns: [
       {
         protocol: "https",
         hostname: "cdn.sanity.io",
       },
     ],
-    minimumCacheTTL: 2678400,
   },
   // Note: Cross-origin warnings from local network IPs (e.g., 192.168.1.12) in development
   // are expected when running Playwright tests. These warnings are informational
