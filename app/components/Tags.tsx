@@ -67,6 +67,10 @@ export const Tags: React.FC<TagsProps> = ({
             <Link
               className="relative z-10 no-underline hover:underline"
               href={`/tags/${toTagSlug(tag.label)}`}
+              // Tag lists put dozens of links in view. Prefetching each one
+              // reads a full tag page from Vercel's ISR cache, which is billed
+              // per 8 KB, for pages most visitors never open.
+              prefetch={false}
             >
               {tag.label}
             </Link>
