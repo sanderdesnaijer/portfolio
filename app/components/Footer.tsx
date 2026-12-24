@@ -80,6 +80,9 @@ export function Footer({
                   <Link
                     href="/info/cookies"
                     className="text-sm hover:underline"
+                    // In the footer of every page but rarely opened: skip the
+                    // prefetch, which is a billed ISR read on Vercel.
+                    prefetch={false}
                   >
                     {cookiePolicyLabel}
                   </Link>

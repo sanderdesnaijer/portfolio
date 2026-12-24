@@ -42,9 +42,12 @@ export const ProjectListItem = ({
               className="mt-0 mb-0 scale-100 object-fill transition group-hover:blur-[2px] group-hover/item:scale-105 group-hover/item:blur-none md:transform-gpu"
               src={imageURL}
               alt={imageALT}
+              // No `sizes`: the thumbnail is never wider than 350px, so the
+              // 1x/2x srcset is enough. A `sizes` with vw makes next/image
+              // emit eight or more candidate URLs per thumbnail, which
+              // multiplied the HTML size of every list page.
               width={350}
               height={350}
-              sizes="(max-width: 768px) 100vw, 350px"
               priority={index !== undefined && index <= 2}
             />
           </div>
